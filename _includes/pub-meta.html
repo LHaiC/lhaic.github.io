@@ -19,7 +19,7 @@
     pub_pdf_url     absolute URL of the PDF (external URLs kept as-is)
 {% endcomment %}
 {%- assign pub_doc = include.doc | default: page -%}
-{%- assign pub_authors_raw = pub_doc.authors | default: '' | remove: '†' | remove: '*' | replace: ' and ', ', ' -%}
+{%- assign pub_authors_raw = pub_doc.authors | default: '' | remove: '†' | remove: '\*' | remove: '*' | replace: ' and ', ', ' -%}
 {%- assign pub_authors = pub_authors_raw | split: ',' -%}
 {%- capture pub_bib_authors -%}
   {%- for pub_author in pub_authors -%}

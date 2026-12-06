@@ -32,7 +32,7 @@ layout: default
           {% endif %}
           {% if page.authors %}
             <p class="page__meta">
-              {{ page.authors | replace: 'Haichuan Liu', '<strong>Haichuan Liu</strong>' | markdownify | remove: '<p>' | remove: '</p>' }}
+              {{ page.authors | replace: '*', '\*' | replace: 'Haichuan Liu', '<strong>Haichuan Liu</strong>' | markdownify | remove: '<p>' | remove: '</p>' }}
             </p>
           {% endif %}
         {% if page.modified %}

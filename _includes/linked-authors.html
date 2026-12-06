@@ -6,4 +6,4 @@
     {% assign rendered_authors = rendered_authors | replace: author.name, linked_author %}
   {% endif %}
 {% endfor %}
-{{ rendered_authors | replace: 'Haichuan Liu', '<strong>Haichuan Liu</strong>' | markdownify | remove: '<p>' | remove: '</p>' }}
+{{ rendered_authors | replace: '*', '\*' | replace: 'Haichuan Liu', '<strong>Haichuan Liu</strong>' | markdownify | remove: '<p>' | remove: '</p>' }}
