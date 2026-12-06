@@ -7,8 +7,9 @@ excerpt: ''
 date: 2026-05-08
 venue: 'IEEE/ACM International Symposium of EDA (ISEDA), Singapore, May, 2026.'
 venue_short: "ISEDA'26"
-venue_url: 'https://www.eda2.com/iseda/index.html'
+venue_url: 'https://www.eda2.com/iseda2026/'
 authors: "Haichuan Liu†, Zizheng Guo†, Runsheng Wang and Yibo Lin*"
+doi: '10.1109/iseda70083.2026.11751490'
 paperurl: '/files/ISEDA2026_ElmoreCeff.pdf'
 ---
 
