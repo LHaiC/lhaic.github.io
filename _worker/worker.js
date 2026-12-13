@@ -1,5 +1,8 @@
+import weights from '../openhai/models/reflex-v1.bin';
 import { ParameterError } from '../openhai/sampling.js';
-import { SiteDataError, complete, modelsPath, profilePath, readSite } from '../openhai/completion.js';
+import { installModel, SiteDataError, complete, modelsPath, profilePath, readSite } from '../openhai/completion.js';
+
+installModel(weights);
 
 const headers = { 'Cache-Control': 'no-store' };
 const reply = (body, status = 200) => Response.json(body, { status, headers });

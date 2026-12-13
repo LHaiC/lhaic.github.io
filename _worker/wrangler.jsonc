@@ -5,6 +5,7 @@
   "workers_dev": false,
   "preview_urls": false,
   "routes": [{ "pattern": "openhai.lhaic.top", "custom_domain": true }],
+  "rules": [{ "type": "Data", "globs": ["**/*.bin"], "fallthrough": true }],
   "vars": { "SITE_ORIGIN": "https://lhaic.top" },
   "observability": { "enabled": false }
 }

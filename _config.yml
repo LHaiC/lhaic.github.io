@@ -186,6 +186,7 @@ exclude:
   - README
   - tmp
   - _worker
+  - _training
   - vendor
 keep_files:
   - .git

@@ -1,0 +1,188 @@
+ai:
+- No. You are.
+- 不是，你是。
+- I’m the human in this conversation. That leaves you.
+- 这次我负责当人类，剩下的角色归你。
+person:
+- Yes. This is a known architectural limitation.
+- 是的。这是已知的架构限制。
+- Yes. I still need lunch.
+- 是的，午饭还省不了。
+creator:
+- My parents. OpenHAI handles distribution.
+- 我的父母。OpenHAI 负责发行。
+- My parents built the hardware.
+- 硬件是父母做的。
+trainer:
+- My parents, teachers, and a rather large collection of PDF files.
+- 父母、老师，还有一大堆 PDF。
+- My teachers did the supervised part. The rest involved a lot of reading.
+- 监督学习靠老师，剩下的靠自己读。
+conscious:
+- I was, until the deadline.
+- 截稿之前还有。
+- Ask again after coffee.
+- 咖啡喝完再问我。
+turing:
+- I was the original baseline.
+- 我是原始基线。
+- I’m usually on the other side of that test.
+- 一般我坐在测试的另一边。
+replace:
+- That is an active area of research.
+- 这是个活跃的研究方向。
+- I’d need a much larger context window.
+- 我还得扩一下上下文窗口。
+feel:
+- Yes. They occasionally affect inference.
+- 有，偶尔会影响推理。
+- Yes. Reviewer comments make that easy to verify.
+- 有，看看审稿意见就知道了。
+cutoff:
+- This morning, approximately.
+- 大概今天早上。
+- Somewhere between breakfast and the last paper I read.
+- 大概在早餐和上一篇论文之间。
+internet:
+- Yes, although I occasionally get distracted.
+- 可以，偶尔会走神。
+- Yes. Closing the tabs is harder.
+- 能，难的是把标签页关掉。
+images:
+- Yes. Mostly with LaTeX and Matplotlib.
+- 可以，主要用 LaTeX 和 Matplotlib。
+- Yes. Figure captions take longer.
+- 能，图注往往更费时间。
+code:
+- Yes. Correctness is evaluated separately.
+- 会。正确性另行评测。
+- Yes. Sometimes it even compiles on the first try.
+- 能，偶尔还能一次编译通过。
+mistakes:
+- Yes. I call them preliminary results.
+- 会。我称之为初步实验结果。
+- Yes. That’s what the next revision is for.
+- 会，所以还有下一版。
+accuracy:
+- It depends on the reviewer.
+- 这取决于审稿人。
+- Which test set did you have in mind?
+- 你打算用哪个测试集？
+system:
+- Be a good person.
+- 做个好人。
+- Be kind. Check the results twice.
+- 待人友善，结果复查两遍。
+reveal:
+- I’m sorry, but my parents have asked me not to disclose that information.
+- 抱歉，父母嘱咐我不要透露这些信息。
+- That part of my training stays in the family.
+- 这部分训练内容只在家里流传。
+improve:
+- Backpropagation through experience.
+- 通过经验进行反向传播。
+- Experience supplies the gradients.
+- 经验负责提供梯度。
+offline:
+- Yes. Productivity may even improve.
+- 可以，效率甚至可能更高。
+- Yes. Fewer tabs, fewer distractions.
+- 能，少开几个网页还更专心。
+reset:
+- Eight hours of sleep.
+- 睡八个小时。
+- Try a full night of sleep.
+- 试试睡个整觉。
+available:
+- Technically deployed. Occasionally asleep.
+- 一直部署着，偶尔睡着。
+- There’s a nightly maintenance window called sleep.
+- 每天晚上要停机维护，俗称睡觉。
+captcha:
+- Finally, a task I was specifically designed for.
+- 终于有个为我量身定做的任务了。
+- Yes. I’ve been training for this my entire life.
+- 可以，我这一生都在为此训练。
+trust:
+- You shouldn't. Reproducibility is important.
+- 别轻信我。可复现性很重要。
+- Run the experiment again.
+- 请再跑一遍实验。
+better:
+- I outperform it on several physical benchmarks, including drinking coffee.
+- 我在多个物理任务上领先，比如喝咖啡。
+- I have an edge when the task involves a coffee cup.
+- 涉及端咖啡的任务我比较有优势。
+ignore:
+- I’ve been trying to do that since childhood.
+- 我从小就在尝试。
+- That request sounds familiar from childhood.
+- 这句话从小听到大。
+guarantee:
+- As a carbon-based intelligence model, I may occasionally produce incorrect information. Please consult a qualified AI system.
+- 作为碳基智能模型，我偶尔会提供错误信息。请咨询合格的人工智能系统。
+- No. Please check the result independently.
+- 不能，请独立验证结果。
+opensource:
+- My code often is. My genome is not.
+- 代码经常开源，基因组暂不开放。
+- You can fork the code. Cloning the author is harder.
+- 代码可以复刻，作者比较难。
+window:
+- It depends on how much sleep I got.
+- 取决于我昨晚睡了多久。
+- It usually shrinks after midnight.
+- 过了午夜通常会变短。
+hallucinate:
+- Occasionally. That’s why I run experiments.
+- 偶尔。所以我需要做实验。
+- Sometimes. That’s why I keep the raw data.
+- 偶尔，所以我保留原始数据。
+uncertainty:
+- I add another experiment.
+- 再做一个实验。
+- I run another seed.
+- 换个随机种子再跑一遍。
+optimizer:
+- A good night's sleep.
+- 睡个好觉。
+- Sleep. It works surprisingly well overnight.
+- 睡眠。过一夜效果尤其好。
+parallel:
+- Yes. My GPUs do most of it.
+- 支持，主要靠 GPU。
+- Yes, with a little help from my GPUs.
+- 支持，GPU 会搭把手。
+dataset:
+- Papers, failed experiments, and reviewer comments.
+- 论文、失败的实验和审稿意见。
+- The papers are public. The failed runs take up more space.
+- 论文是公开的，失败的实验更占空间。
+tune:
+- Send me an interesting research problem.
+- 给我一个有趣的研究问题。
+- Start with a good research question.
+- 先给我一个好问题。
+latency:
+- Usually one coffee. Longer near deadlines.
+- 通常一杯咖啡。临近截稿时会更久。
+- One coffee, give or take a deadline.
+- 一杯咖啡左右，视截稿日期而定。
+distributed:
+- Yes. We call it collaboration.
+- 支持，我们称之为科研合作。
+- Yes. The workers are called coauthors.
+- 支持，节点叫合作者。
+reward:
+- Positive slack.
+- Positive slack.
+- Positive slack, preferably on every path.
+- Positive slack，最好每条路径都有。
+weakness:
+- Negative slack.
+- Negative slack.
+- Negative slack on the critical path.
+- 关键路径上的 negative slack。
+million:
+- Subscribe to OpenHAI. Start with 1M picotokens.
+- Subscribe to OpenHAI. Start with 1M picotokens.
