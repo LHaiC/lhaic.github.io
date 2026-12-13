@@ -27,6 +27,12 @@ layout: null
 - [{{ post.title }}]({{ site.url }}{{ site.baseurl }}{{ post.url }}) — {{ post.date | date: '%Y-%m-%d' }}
 {% endfor %}
 
+## OpenHAI
+
+- [OpenHAI]({{ site.canonical_origin }}/openhai/): HAI-0.1, a personal-site experiment with a fictional model persona.
+- [System card]({{ site.canonical_origin }}/openhai/v1/system-card.json) and [model information]({{ site.canonical_origin }}/openhai/v1/models.json)
+- [Read-only MCP server]({{ site.openhai_api_url | remove: '/v1' }}/mcp): configure Streamable HTTP in your client. Use get_profile, get_contact, search_publications, get_publication and get_bibtex for academic data. Use ask_hai for the persona.
+
 ## Machine-readable
 
 - [profile.json]({{ site.url }}{{ site.baseurl }}/api/profile.json): structured profile data

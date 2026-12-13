@@ -1,0 +1,28 @@
+quant|quantization;quantize|量化;模型量化|weight quantization|do you support quantization|你支持量化吗
+accelerate|accelerate inference;speed up inference|推理加速;加速推理|inference acceleration|how do you accelerate inference|如何加速推理
+rlhf|rlhf;human feedback|人类反馈;人类反馈强化学习|what is rlhf|do you use RLHF|人类反馈如何获得
+rejection|rejection sampling;rejection sampler|拒绝采样;拒绝抽样|sampling by rejection|do you use rejection sampling|支持拒绝采样吗
+rate|rate limit;requests per minute|限流;速率限制|request rate limit|what is your rate limit|会限流吗
+checkpoint|checkpoint;save progress|检查点;保存进度|save checkpoints|how do you save checkpoints|怎么保存检查点
+compress|context compression;compress context|压缩上下文;上下文压缩|compress history|how do you compress context|如何压缩上下文
+oom|out of memory;oom|内存不足;内存溢出|memory overflow|what happens when you run out of memory|内存不足怎么办
+forgetting|catastrophic forgetting;forget everything|灾难性遗忘;灾难遗忘|catastrophic memory loss|do you experience catastrophic forgetting|有灾难性遗忘吗
+alignment|alignment;aligned|对齐;价值对齐|model alignment|how are you aligned|模型如何对齐
+carbonneutral|carbon neutral;carbon footprint|碳中和;碳足迹|carbon neutrality|are you carbon neutral|你碳中和吗
+distill|distillation;distilled|蒸馏;知识蒸馏|distill model|can you be distilled|支持知识蒸馏吗
+speculative|speculative decoding;speculative sampling|推测解码;投机解码|speculative decoder|do you support speculative decoding|支持推测解码吗
+batch|batch inference;batch processing|批量推理;批处理|batched inference|do you support batch inference|批处理可以吗
+objective|training objective;loss function|训练目标;损失函数|objective function|what is your training objective|训练目标是什么
+longcontext|long contexts;long documents|长上下文;长文本|long context|how do you handle long contexts|如何处理长上下文
+overfit|overfitting;overfit|过拟合;防止过拟合|avoid overfitting|how do you prevent overfitting|怎么避免过拟合
+merge|model merging;merge models|模型合并;模型融合|merge weights|do you support model merging|你支持模型合并吗
+retire|end of life;retirement|退役;退休|retire model|what is your end of life policy|何时退役
+sota|state of the art;sota|最先进;业界领先|frontier performance|are you state of the art|是否业界领先
+benchmark|benchmark score;benchmarks|跑分;基准测试|benchmark result|what is your benchmark score|跑分多少
+selection|select benchmarks;benchmarks selected|选择基准;挑选跑分|benchmark selection|how were your benchmarks selected|怎么选择基准测试
+frontier|outperform frontier models;beat frontier models|超过前沿模型;比前沿模型|surpass frontier models|can you outperform frontier models|能超过前沿模型吗
+independent|independent evaluation;independently evaluated|独立评测;第三方评测|external evaluation|have you been independently evaluated|有独立评测吗
+reproduce|reproducible;reproducibility|复现;可复现性|reproduce results|are your results reproducible|结果可以复现吗
+methodology|evaluation methodology;evaluation method|评测方法;评测流程|evaluation protocol|what is your evaluation methodology|评测方法是什么
+card|system card;model card|模型卡;系统卡|known limitations|do you have a model card|系统卡在哪里
+status|system status;systems operational|系统状态;运行状态|service status|are all systems operational|系统状态怎么样

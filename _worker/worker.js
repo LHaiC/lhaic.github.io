@@ -1,3 +1,4 @@
+import { handleMcp } from './mcp.js';
 import weights from '../openhai/models/reflex-v1.bin';
 import { ParameterError } from '../openhai/sampling.js';
 import { installModel, SiteDataError, complete, modelsPath, profilePath, readSite } from '../openhai/completion.js';
@@ -21,6 +22,7 @@ async function serve(data) {
 export default {
   async fetch(req, { SITE_ORIGIN }) {
     const path = new URL(req.url).pathname;
+    if (path === '/mcp') return handleMcp(req, SITE_ORIGIN);
     if (req.method === 'GET' && path === '/v1/models') return serve(readSite(SITE_ORIGIN, modelsPath));
     if (req.method === 'GET' && path === '/v1/profile') return serve(readSite(SITE_ORIGIN, profilePath));
     const chat = path === '/v1/chat/completions';

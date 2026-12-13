@@ -270,3 +270,10 @@ summary { padding: 12px 0; cursor: pointer }
   }
   .disclosure[open]::details-content { height: auto }
 }
+#agents .panel { margin-top: 12px }
+#agents .panel pre { margin: 0 }
+@media (max-width: 580px) {
+  #sdk #agents dl { grid-template-columns: 1fr }
+  #sdk #agents dt { padding-bottom: 3px; border-bottom: 0 }
+  #sdk #agents dd { padding-top: 0 }
+}

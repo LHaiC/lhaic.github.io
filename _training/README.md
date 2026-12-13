@@ -71,3 +71,30 @@ The evaluation script prints hybrid, expanded rule and standalone INT8 metrics
 in that order. On the local desktop Chromium run, warm classification of a short
 English prompt took approximately 4.1 ms median and 4.8 ms p95 over 100 calls.
 A narrow viewport uses the same desktop CPU.
+
+## System card experiment
+
+The shipped 67-class network remains unchanged. To reproduce the 95-class
+candidate, use a scratch copy of this directory under tmp, append card-candidate.tsv
+to that copy's topics.tsv, and run train.py for seeds 42, 2026 and 3407. Pack
+each in its own scratch root with an openhai/models directory. From the repository
+root run `node _training/card-eval.mjs` with the three packed paths as arguments.
+
+The 28 new labels are absent from the shipped network. On 56 bilingual probes
+before the final passive-voice adjustment, new rules alone resolved 55, leaving
+only "How is context compressed?" for the classifier. Counts below separate raw
+argmax from routed results. The 133 old probes exclude the same duplicated
+utterance as the earlier evaluation. All four hybrids rejected 500/500 existing
+unrelated probes. All candidates matched Python top labels on 190 export checks.
+
+| Weights | New raw /56 | New hybrid /56 | Old raw /133 | Old hybrid /133 |
+| --- | ---: | ---: | ---: | ---: |
+| Shipped | 0 | 55 | 103 | 131 |
+| 42 | 41 | 55 | 104 | 131 |
+| 2026 | 44 | 55 | 103 | 131 |
+| 3407 | 43 | 56 | 95 | 131 |
+
+Validation selected 42. The single additional answer from seed 3407 was not
+a repeatable gain. The production grammar now accepts the missed passive form.
+These prompts are regression examples and contain substantial keyword overlap.
+They cannot establish performance on unconstrained phrasing.

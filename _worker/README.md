@@ -12,6 +12,7 @@ running on port 4000. The override points the local Worker at the local site.
 
 ```sh
 cd _worker
+npm ci
 npx wrangler@4 dev --port 18787 --var SITE_ORIGIN:http://127.0.0.1:4000
 ```
 
@@ -70,3 +71,12 @@ The Worker retains no chat state. Send previous turns in `messages` or supply
 newline-separated `context`. Compression removes old text without summarizing it.
 Effort sets the number of lines searched for a topic. The counters use HAI's
 word and punctuation rules, not an external tokenizer.
+
+## Agent tools
+
+Run `npm ci` in this directory before building or deploying. The Worker uses the
+official MCP SDK for stateless Streamable HTTP on /mcp. No SDK code runs on the
+website. Test handshake, discovery and the six tools with
+`node test.mjs http://127.0.0.1:18787/mcp` or pass the production URL.
+The search filters are combined with AND. Pass IDs from search to the two detail
+tools. No tool sends email or writes to the site.

@@ -2,6 +2,14 @@
   [
     { "anchor": "https://lhaic.top/.well-known/api-catalog",
       "item": [
+        { "href": "https://openhai.lhaic.top/mcp",
+          "title": "OpenHAI read-only MCP server (Streamable HTTP)" },
+        { "href": "https://openhai.lhaic.top/v1/models",
+          "type": "application/json", "title": "OpenHAI model list" },
+        { "href": "https://openhai.lhaic.top/v1/profile",
+          "type": "application/json", "title": "OpenHAI profile" },
+        { "href": "https://lhaic.top/openhai/v1/system-card.json",
+          "type": "application/json", "title": "HAI-0.1 system card" },
         { "href": "https://lhaic.top/api/profile.json",
           "type": "application/json",
           "title": "Author profile (name, affiliation, ORCID, scholarly profile links)" },

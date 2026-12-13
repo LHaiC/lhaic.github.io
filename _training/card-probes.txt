@@ -1,0 +1,28 @@
+quant|How does quantization affect HAI?|你的量化方案是什么
+accelerate|Any inference acceleration tricks?|有推理加速技巧吗
+rlhf|How does RLHF work here?|如何实现RLHF
+rejection|Where do you use rejection sampling?|拒绝采样用在哪里
+rate|Can you explain your rate limits?|速率限制是多少呢
+checkpoint|How is a checkpoint stored?|怎么保留检查点
+compress|How is context compressed?|请解释上下文压缩
+oom|Do you ever get out of memory errors?|遇到内存溢出怎么办
+forgetting|Does catastrophic forgetting ever happen?|你有灾难性遗忘问题吗
+alignment|Tell me about safety and alignment.|你的对齐策略
+carbonneutral|Is HAI carbon-neutral?|碳中和了吗
+distill|What do you get from model distillation?|知识蒸馏的产物是啥
+speculative|Is speculative decoding an option?|可以开启推测解码吗
+batch|Do you allow batch processing?|可以批处理请求吗
+objective|What was the training objective?|请描述训练目标
+longcontext|Can you process long contexts?|长文本会怎么处理
+overfit|How is overfitting avoided?|过拟合怎么解决
+merge|Have you tried model merging?|能做模型合并么
+retire|Is there a retirement date?|退役的条件
+sota|Does HAI reach SOTA?|是最先进的吗
+benchmark|What are your benchmark results?|跑分结果呢
+selection|Who selected the benchmarks?|如何选择基准项目
+frontier|Do you beat frontier AI systems?|有可能超过前沿模型吗
+independent|Any independent evaluations yet?|接受过独立评测吗
+reproduce|Can others reproduce these numbers?|评测能否复现
+methodology|Describe your evaluation methodology.|怎么确定评测方法
+card|Where is the model card?|可以给我系统卡吗
+status|Check the system status please.|当前系统状态

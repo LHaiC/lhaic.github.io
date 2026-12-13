@@ -62,6 +62,34 @@ console.log(result.choices[0].message.content);</pre>
   <dt>POST /completions</dt><dd>prompt → choices[0].text</dd>
   <dt>POST /chat/completions</dt><dd>Last user message → choices[0].message.content</dd>
 </dl>
+{% assign mcp = endpoint | remove: '/v1' | append: '/mcp' %}
+<details class="disclosure" id="agents">
+  <summary>Connect your agent</summary>
+  <p>Give your coding agent read-only access to {{ site.author.name }}’s research, publications and public profile.</p>
+  <dl>
+    <dt>Transport</dt><dd>Streamable HTTP</dd>
+    <dt>Server URL</dt><dd><code>{{ mcp }}</code></dd>
+    <dt>Authentication</dt><dd>None</dd>
+  </dl>
+  <div class="panel">
+    <div>Codex<button data-copy="codex-command">Copy</button></div>
+    <pre id="codex-command">codex mcp add openhai --url {{ mcp }}</pre>
+  </div>
+  <div class="panel">
+    <div>Claude Code<button data-copy="claude-command">Copy</button></div>
+    <pre id="claude-command">claude mcp add --transport http openhai {{ mcp }}</pre>
+  </div>
+  <h4>Try asking</h4>
+  <p>Find Haichuan Liu’s papers on GPU timing analysis and return their BibTeX entries.</p>
+  <dl>
+    <dt>get_profile</dt><dd>Affiliation and research interests</dd>
+    <dt>search_publications</dt><dd>Filter by keyword, author, venue and year</dd>
+    <dt>get_publication</dt><dd>Abstract, DOI and available paper links</dd>
+    <dt>get_bibtex</dt><dd>Citation by publication ID</dd>
+    <dt>get_contact</dt><dd>Public email and GitHub</dd>
+    <dt>ask_hai</dt><dd>Ask HAI-0.1 a question</dd>
+  </dl>
+</details>
 <h3>Generation settings</h3>
 <dl>
   <dt>context</dt><dd>Earlier questions, one per line. Chat also uses the messages before the last user turn.</dd>

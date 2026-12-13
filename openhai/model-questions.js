@@ -11,7 +11,7 @@ const patterns = [
   ['rejection', /rejection sampl|拒绝采样|拒绝抽样/],
   ['rate', /rate limit|requests per minute|限流|速率限制/],
   ['checkpoint', /checkpoint|检查点|保存进度/],
-  ['compress', /context compression|compress (?:the |your )?context|压缩上下文|上下文压缩/],
+  ['compress', /context compress(ion|ed)|compress (?:the |your )?context|压缩上下文|上下文压缩/],
   ['oom', /out of memory|\boom\b|内存不足|内存溢出/],
   ['forgetting', /catastrophic forgetting|灾难性?遗忘/],
   ['alignment', /alignment|aligned|对齐/],

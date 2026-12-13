@@ -9,10 +9,14 @@ $('#theme').onclick = () => {
 };
 
 function revealCard() {
+  if (location.hash === '#agents') {
+    $('[aria-controls="sdk"]').click();
+    $('#agents').open = true;
+    $('#agents').scrollIntoView();
+  }
   if (location.hash === '#system-card') $('#system-card').open = true;
 }
-window.addEventListener('hashchange', revealCard);
-revealCard();
+
 
 const preset = $('#preset');
 const promptBox = $('#prompt');
@@ -41,6 +45,8 @@ for (const tab of document.querySelectorAll('.tabs button')) {
     }
   };
 }
+window.addEventListener('hashchange', revealCard);
+revealCard();
 document.querySelectorAll('a[href="#api"]').forEach(link => {
   link.onclick = () => $('[aria-controls="playground"]').click();
 });
