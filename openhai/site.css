@@ -261,6 +261,8 @@ summary { padding: 12px 0; cursor: pointer }
 .disclosure[open] summary::after { content: "−" }
 .disclosure h4 { margin: 16px 0 4px }
 .disclosure p, .disclosure ul { margin: 0 0 16px; max-width: 72ch; line-height: 1.65; color: var(--muted) }
+#system-card :is(p, ul) { max-width: none }
+#system-card :is(p, li) { text-wrap: balance }
 @media (prefers-reduced-motion: no-preference) {
   .disclosure::details-content {
     interpolate-size: allow-keywords;

@@ -79,7 +79,7 @@ permalink: /openhai/
       <h4>Known limitations</h4>
       <ul>{% for item in card.limitations %}<li>{{ item }}</li>{% endfor %}</ul>
       <h4>Safety &amp; alignment</h4>
-      <p>{{ card.alignment }}</p>
+      <p>{{ card.alignment | replace_first: '. ', '.<br>' }}</p>
       <h4>Environmental impact</h4>
       <p>{{ card.environment }}</p>
     </details>
