@@ -38,7 +38,7 @@
 * { box-sizing: border-box }
 body {
   margin: auto;
-  width: min(92%, 980px);
+  width: min(92%, 960px);
   background: var(--bg);
   color: var(--ink);
   font: 15px/1.55 Inter, system-ui, sans-serif;
@@ -57,7 +57,6 @@ a, button { color: inherit; text-decoration: none; cursor: pointer }
 button { border: none; background: none; padding: 0; font: inherit }
 #theme { font-size: 22px }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
-main { max-width: 844px; margin: auto }
 .hero { padding: clamp(44px,6vw,80px) 0 52px; text-align: center; color: var(--muted); font-size: 17px }
 h1, h2, h3, .tag, strong { margin: 0; color: var(--ink); font: 400 40px/1.1 var(--serif); letter-spacing: -.035em }
 h1 { font-size: clamp(76px,10vw,128px); line-height: 1; letter-spacing: -.06em }
@@ -85,7 +84,7 @@ section { padding: 44px 0 }
 section + section, footer { border-top: 1px solid var(--rule) }
 h2 { margin-bottom: 26px }
 h2 span { font: 14px var(--mono); letter-spacing: normal; margin-right: 16px; vertical-align: middle }
-figure { margin: 0 -6% 28px; background: var(--panel); padding: 20px 0 14px }
+figure { margin: 0 0 28px; background: var(--panel); padding: 20px 0 14px }
 svg { display: block }
 figure svg, #signal svg { width: 100%; max-width: 760px; margin: auto; font: 20px var(--serif) }
 .labels { font: 16px var(--mono); fill: var(--accent) }
@@ -111,9 +110,6 @@ button:disabled { opacity: .5; cursor: default }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 24rem; overflow: auto; font: 13px/1.55 var(--mono) }
 .resources a { margin-left: 10px }
 footer { padding: 24px 0 }
-@media (max-width: 940px) {
-  figure { margin-inline: 0 }
-}
 @media (max-width: 760px) {
   .pair { grid-template-columns: minmax(0,1fr); gap: 14px }
   .pair:has(dl) { gap: 0 }
