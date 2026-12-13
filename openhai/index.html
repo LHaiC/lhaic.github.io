@@ -1,0 +1,155 @@
+---
+layout: null
+title: OpenHAI
+permalink: /openhai/
+---
+{% assign model = site.data.openhai.model %}
+{% assign bio = model.biological_estimates %}
+{% assign endpoint = site.openhai_api_url %}
+{% assign mail = site.author.personal_email | prepend: "mailto:" | append: "?subject=OpenHAI%20Research%20Access" %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenHAI</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>
+    const savedTheme = localStorage.getItem('theme');
+    document.documentElement.dataset.theme = ['light', 'dark'].includes(savedTheme) ? savedTheme :
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="playground.js"></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top">
+    {% include openhai-mark.svg %}OpenHAI
+  </a>
+  <nav>
+    <a href="#model">Model</a><a href="#access">Access</a><a href="#api">API</a><a href="{{ site.baseurl }}/">Home ↗</a>
+    <button id="theme" aria-label="Toggle dark mode">◐</button>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <h1>HAI-0.1</h1>
+    <p class="tag">{{ model.tagline }}</p>
+    <p>{{ model.subtitle }}</p>
+    <div><a class="button primary" href="#access">Get access</a> <a class="button" href="#api">Try the API</a></div>
+  </div>
+  <div class="stats">
+    <div><strong>{{ bio.neurons | divided_by: 1000000000 }}B</strong>Neurons</div>
+    <div><strong>~{{ bio.synaptic_connections_approx | divided_by: 1000000000000 }}T</strong>Synaptic connections</div>
+    <div><strong>~{{ bio.brain_power_w_approx }} W</strong>Brain power</div>
+    <div><strong>{{ model.deployed_instances }}</strong>Instance</div>
+  </div>
+  <small>Neuron count, synapse count and power are general human brain estimates, not individual measurements.
+    <a href="https://pubmed.ncbi.nlm.nih.gov/19226510/">[1]</a>
+    <a href="https://bri.ucla.edu/brain-fact/billions-of-neurons-trillions-of-synapses/">[2]</a>
+  </small>
+  <section id="model">
+    <h2><span>01</span>Model</h2>
+    <figure>
+      {% include openhai-system.svg marker="model-arrow" %}
+      <figcaption>Fig. 1 · Conceptual illustration</figcaption>
+    </figure>
+    <div class="pair">
+      <dl>
+        <dt>Architecture</dt><dd>{{ model.architecture }}</dd>
+        <dt>Precision</dt><dd>{{ model.precision }}</dd>
+        <dt>Context window</dt><dd>{{ model.context_window }}</dd>
+        <dt>Training</dt><dd>{{ model.training }}</dd>
+        <dt>Memory</dt><dd>{{ model.memory }}</dd>
+      </dl>
+      <dl>
+        <dt>Modalities</dt><dd>{{ model.modalities }}</dd>
+        <dt>Specialization</dt><dd>{{ model.specialization }}</dd>
+        <dt>Deployment</dt><dd>{{ site.author.school_short }}, {{ site.author.employer }}</dd>
+        <dt>Weights</dt><dd>{{ model.weights }}</dd>
+        <dt>License</dt><dd>{{ model.license }}</dd>
+      </dl>
+    </div>
+  </section>
+  <section id="access">
+    <h2><span>02</span>Access</h2>
+    <div class="pair">
+      <article>
+        {% assign plan = model.access.reader %}
+        <h3>{{ plan.name }}</h3>{{ plan.price }}
+        <ul>{% for feature in plan.features %}<li>{{ feature }}</li>{% endfor %}</ul>
+        <a class="button" href="{{ site.baseurl }}/">Get started</a>
+      </article>
+      <article>
+        {% assign plan = model.access.research %}
+        <h3>{{ plan.name }}</h3>{{ plan.price }}
+        <ul>{% for feature in plan.features %}<li>{{ feature }}</li>{% endfor %}</ul>
+        <a class="button primary" href="{{ mail }}">Request access</a>
+      </article>
+    </div>
+  </section>
+  <section id="api">
+    <h2><span>03</span>API</h2>
+    <div class="tabs">
+      <button aria-controls="playground" aria-pressed="true">Playground</button>
+      <button aria-controls="sdk" aria-pressed="false">SDK &amp; Examples</button>
+    </div>
+    <div id="playground" data-origin="{{ site.canonical_origin }}">
+      <form>
+        <label for="preset">Preset</label>
+        <select id="preset">
+          <option>Introduce yourself.</option>
+          <option>What do you run on?</option>
+          <option>What's your favorite food?</option>
+          <option>What's your favorite drink?</option>
+          <option>Show me your CV.</option>
+          <option>List your publications.</option>
+          <option>What are your research interests?</option>
+          <option>What programming languages do you support?</option>
+          <option>How can we collaborate?</option>
+          <option value="">Custom prompt</option>
+        </select>
+        <label for="prompt">Prompt</label>
+        <textarea id="prompt" rows="2" maxlength="400" placeholder="Enter your prompt…" required></textarea>
+        <button class="primary" id="run" aria-keyshortcuts="Control+Enter Meta+Enter">Run →</button>
+        <details id="parameters">
+          <summary>Generation settings <output id="summary"></output></summary>
+          <fieldset id="controls">
+            <label for="context">Context</label>
+            <button type="button" id="previous" disabled>Use last prompt</button>
+            <textarea id="context" name="context" rows="2" maxlength="8192" placeholder="Add earlier questions, one per line"></textarea>
+            <div id="options"></div>
+            <p id="budget"></p>
+            <button type="button" id="reset">Reset settings</button>
+          </fieldset>
+        </details>
+      </form>
+      <div id="stats" hidden>
+        <output></output>
+        <button id="reuse">Reuse seed</button>
+      </div>
+      <div class="pair">
+        <div class="panel">
+          <div>Request<button data-copy="request">Copy</button></div>
+          <pre id="request"></pre>
+        </div>
+        <div class="panel">
+          <div>Response<button data-copy="response" disabled>Copy</button></div>
+          <div id="signal" hidden>
+            {% include openhai-system.svg marker="signal-arrow" %}
+          </div>
+          <pre id="response" aria-live="polite">Run a prompt to see the response.</pre>
+          <a id="source" hidden>Open source ↗</a>
+        </div>
+      </div>
+      <p class="resources">Static GET <a href="v1/models.json">models.json</a> <a href="v1/profile.json">profile.json</a> <a href="{{ site.baseurl }}/api/publications.json">publications.json</a></p>
+    </div>
+    <div id="sdk" hidden>
+      {% include openhai-sdk.html %}
+    </div>
+  </section>
+</main>
+<footer>© {{ site.time | date: '%Y' }} OpenHAI. All rights reserved.<a href="{{ site.baseurl }}/">{{ site.author.name }} ↗</a></footer>
+</body>
+</html>

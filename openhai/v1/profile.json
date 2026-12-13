@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+---
+{% assign cv = site.pages | where: "url", "/cv/" | first %}
+{% include api/profile.json cv=cv %}

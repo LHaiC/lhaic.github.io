@@ -1,0 +1,31 @@
+<svg class="openhai-mark" width="32" height="34" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      a .openhai-mark path {
+        animation: openhai-draw var(--duration) ease-in-out var(--delay) backwards;
+      }
+      a .openhai-mark .outline { --duration: 1.2s; --delay: 0s }
+      a .openhai-mark .left-stem { --duration: .8s; --delay: .6s }
+      a .openhai-mark .right-stem { --duration: .8s; --delay: .8s }
+      a .openhai-mark .crossbar { --duration: .5s; --delay: 1.3s }
+    }
+    @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+      a:hover .openhai-mark path:not(.outline) {
+        animation: openhai-draw var(--duration) ease-in-out var(--delay) backwards,
+                   openhai-hover var(--duration) ease-in-out calc(var(--delay) - .6s) backwards;
+      }
+    }
+    @keyframes openhai-hover {
+      from { stroke-dasharray: 1; stroke-dashoffset: 1 }
+      to { stroke-dasharray: 1; stroke-dashoffset: 0 }
+    }
+    @keyframes openhai-draw {
+      from { stroke-dasharray: 1; stroke-dashoffset: 1 }
+      to { stroke-dasharray: 1; stroke-dashoffset: 0 }
+    }
+  </style>
+  <path class="outline" pathLength="1" d="M16 2 29 9.5v15L16 32 3 24.5v-15Z"/>
+  <path class="left-stem" pathLength="1" d="M10 6v22"/>
+  <path class="right-stem" pathLength="1" d="M22 28V6"/>
+  <path class="crossbar" pathLength="1" d="M10 17h12"/>
+</svg>

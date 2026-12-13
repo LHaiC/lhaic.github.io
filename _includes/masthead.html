@@ -21,7 +21,11 @@
             {% elsif link.url == '/activities/' and page.url contains '/posts/' %}
               {% assign is_current = true %}
             {% endif %}
-            <li class="masthead__menu-item{% if is_current %} masthead__menu-item--current{% endif %}"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item{% if is_current %} masthead__menu-item--current{% endif %}">
+              <a href="{{ domain }}{{ link.url }}"{% if link.url == '/openhai/' %} class="openhai-link"{% endif %}>
+                {% if link.url == '/openhai/' %}{% include openhai-mark.svg %}{% endif %}{{ link.title }}
+              </a>
+            </li>
           {% endfor %}
           <li id="search-toggle" class="masthead__menu-item persist tail">
             <button type="button" class="masthead-search" aria-label="Search the site" title="Search (press /)">

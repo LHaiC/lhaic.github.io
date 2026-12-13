@@ -1,0 +1,11 @@
+---
+layout: null
+sitemap: false
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 34">
+  <style>
+    svg { color: #42685a }
+    @media (prefers-color-scheme: dark) { svg { color: #9dcbb5 } }
+  </style>
+  {% include openhai-mark.svg %}
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 640 242" role="img" aria-label="Text, vision and audio converge on a neuron. A signal crosses a synapse, circulates through a feedback loop and branches into code, research and action.">
+  <defs>
+    <marker id="{{ include.marker }}" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1 1L7 4 1 7" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <g text-anchor="middle" fill="currentColor">
+    <text x="54" y="25">Inputs</text>
+    <text x="320" y="25">Recurrent neural system</text>
+    <text x="586" y="25">Outputs</text>
+    <g class="labels">
+      <text x="54" y="70">{{ site.data.openhai.model.inputs[0] }}</text><text x="54" y="130">{{ site.data.openhai.model.inputs[1] }}</text><text x="54" y="190">{{ site.data.openhai.model.inputs[2] }}</text>
+      <text x="586" y="70">{{ site.data.openhai.model.outputs[0] }}</text><text x="586" y="130">{{ site.data.openhai.model.outputs[1] }}</text><text x="586" y="190">{{ site.data.openhai.model.outputs[2] }}</text>
+      <text x="320" y="103">Synapse</text>
+      <text x="320" y="233">Continual learning</text>
+    </g>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g marker-end="url(#{{ include.marker }})">
+      <path data-step="0" d="M104 64H165"/>
+      <path data-step="0" d="M104 124H165"/>
+      <path data-step="0" d="M104 184H165"/>
+      <path data-step="4" d="M410 109C410 30 230 30 230 108"/>
+      <path data-step="4" d="M230 139C230 225 410 225 410 140"/>
+      <path data-step="5" d="M422 124C465 124 458 64 498 64H526"/>
+      <path data-step="5" d="M422 124H526"/>
+      <path data-step="5" d="M422 124C465 124 458 184 498 184H526"/>
+    </g>
+    <path data-step="1" d="M175 64L202 94 230 124M175 124H230M175 184L230 124"/>
+    <path data-step="1" d="M175 93L203 94 201 70M174 154L203 154 201 178M187 111L202 124 187 137M193 84L194 64M194 164L194 184"/>
+    <path data-step="2" d="M230 124H303"/>
+    <path data-step="2" d="M290 124Q300 124 306 115Q313 124 306 133Q300 124 290 124Z" fill="var(--bg)"/>
+    <path data-step="3" d="M331 114Q326 124 331 134M329 124H410M350 124L370 105 373 86M370 105L389 106M350 124L370 143 373 162M370 143L389 142"/>
+    <g fill="var(--accent)" stroke="none">
+      <circle data-pulse="3" cx="315" cy="121" r="2"/><circle data-pulse="3" cx="322" cy="124" r="2"/>
+      <circle data-pulse="3" cx="315" cy="128" r="2"/>
+    </g>
+    <g fill="var(--bg)" stroke="var(--accent)" stroke-width="2">
+      <circle cx="230" cy="124" r="13"/><circle cx="410" cy="124" r="13"/>
+      <circle data-pulse="1" cx="230" cy="124" r="5" fill="var(--accent)"/>
+      <circle data-pulse="3" cx="410" cy="124" r="5" fill="var(--accent)"/>
+    </g>
+  </g>
+</svg>

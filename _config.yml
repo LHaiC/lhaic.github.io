@@ -13,10 +13,12 @@ title                    : "Haichuan Liu"
 title_separator          : "|"
 name                     : &name "Haichuan Liu"
 description              : &description "Haichuan Liu's personal academic homepage."
-url                      : https://lhaic.top # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+url                      : &site_origin https://lhaic.top # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+canonical_origin         : *site_origin
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lhaic/lhaic.github.io"
 asset_version            : "20261006-search"
+openhai_api_url          : "https://openhai.lhaic.top/v1"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -30,6 +32,8 @@ author:
   bio              : "Ph.D. student at [IC@PKU](https://ic.pku.edu.cn/)"
   location         : "Beijing, China"
   employer         : "Peking University"
+  school           : "School of Integrated Circuits"
+  school_short     : "School of IC"
   uri              : # URL
   personal_email   : "LHaiC@outlook.com"
   school_email     : "haichuanliu@stu.pku.edu.cn"
@@ -181,6 +185,7 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - _worker
   - vendor
 keep_files:
   - .git

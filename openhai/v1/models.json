@@ -1,0 +1,8 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "object": "list",
+  "data": [{{ site.data.openhai.model | jsonify }}]
+}

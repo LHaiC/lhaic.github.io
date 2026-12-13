@@ -7,6 +7,16 @@
   "bio": {{ site.author.bio | markdownify | strip_html | strip_newlines | jsonify }},
   "description": {{ site.description | jsonify }},
   "employer": {{ site.author.employer | jsonify }},
+  {% if include.cv %}
+  "favorite_food": {{ site.data.openhai.favorite_food | jsonify }},
+  "favorite_drink": {{ site.data.openhai.favorite_drink | jsonify }},
+  {% capture fuel %}{% include openhai-fuel.html %}{% endcapture %}
+  "fuel": {{ fuel | strip | jsonify }},
+  "school": {{ site.author.school_short | jsonify }},
+  "degree": {{ include.cv.degree | jsonify }},
+  "research": {{ include.cv.research | jsonify }},
+  "programming": {{ include.cv.programming | jsonify }},
+  {% endif %}
   "location": {{ site.author.location | jsonify }},
   "url": {{ site.url | append: site.baseurl | jsonify }},
   "avatar": {% if site.author.avatar contains '://' %}{{ site.author.avatar | jsonify }}{% else %}{{ site.author.avatar | prepend: '/images/' | prepend: site.baseurl | prepend: site.url | jsonify }}{% endif %},

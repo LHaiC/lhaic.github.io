@@ -1,0 +1,35 @@
+favorite_food: Salmon
+favorite_drink: Coffee
+
+model:
+  id: hai-0.1
+  object: model
+  owned_by: openhai
+  mock: true
+  tagline: A foundation model made of carbon.
+  subtitle: Trained in the real world. Built for research.
+  biological_estimates:
+    neurons: 86000000000
+    synaptic_connections_approx: 100000000000000
+    brain_power_w_approx: 20
+  deployed_instances: 1
+  architecture: Carbon-native Recurrent Neural System
+  precision: Analog / Electrochemical
+  context_window: Dynamic, lossy
+  training: Continual Learning
+  memory: Persistent, imperfect
+  modalities: Text, Vision, Audio, Physical Interaction
+  specialization: EDA, HPC, Static Timing Analysis
+  weights: Not downloadable
+  license: Human Rights
+  inputs: [Text, Vision, Audio]
+  outputs: [Code, Research, Action]
+  access:
+    reader:
+      name: Reader
+      price: Free / forever
+      features: [Public knowledge, Publications and CV, Read-only API]
+    research:
+      name: Research
+      price: By request
+      features: [Research discussions, Human-in-the-loop reasoning, Research collaboration]

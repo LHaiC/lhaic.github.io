@@ -1,6 +1,9 @@
 ---
 layout: cv-layout
 title: "CV"
+degree: "Ph.D. in Integrated Circuit Science and Engineering"
+research: "High-performance EDA systems, GPU acceleration, static timing analysis, delay modeling, and timing-driven optimization."
+programming: "C/C++, CUDA, Rust, Python, Verilog"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -34,15 +37,15 @@ redirect_from:
 
   <section class="resume-section cv-summary">
     <h2>Research Interests</h2>
-    <p>High-performance EDA systems, GPU acceleration, static timing analysis, delay modeling, and timing-driven optimization.</p>
+    <p>{{ page.research }}</p>
   </section>
 
   <section class="resume-section">
     <h2>Education</h2>
     <div class="resume-item">
       <div>
-        <strong>Ph.D. in Integrated Circuit Science and Engineering</strong>
-        <span>School of Integrated Circuits, Peking University</span>
+        <strong>{{ page.degree }}</strong>
+        <span>{{ site.author.school }}, {{ site.author.employer }}</span>
       </div>
       <time>Sep 2026&ndash;Present</time>
     </div>
@@ -58,7 +61,7 @@ redirect_from:
   <section class="resume-section">
     <h2>Technical Skills</h2>
     <dl class="cv-skills">
-      <div><dt>Programming</dt><dd>C/C++, CUDA, Rust, Python, Verilog</dd></div>
+      <div><dt>Programming</dt><dd>{{ page.programming }}</dd></div>
       <div><dt>High-Performance Computing</dt><dd>Parallel algorithms, CPU&ndash;GPU heterogeneous computing, performance optimization</dd></div>
       <!-- <div><dt>Electronic Design Automation</dt><dd>Static timing analysis, delay modeling, timing-driven optimization</dd></div> -->
     </dl>
