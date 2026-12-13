@@ -1,5 +1,7 @@
 // These conversational prompts take precedence over general training and access questions.
 const replies = [
+  [/第[一1]个\s*(?:一百|100)\s*万|(?:赚|挣|攒).{0,8}(?:一百|100)\s*万|\bfirst (?:million|1m|1,?000,?000)\b/,
+    'Subscribe to OpenHAI. Start with 1M picotokens.', '/openhai/#access'],
   [/\bopen source\b|开源/, 'My code often is. My genome is not.'],
   [/\bwhat(?:['’]s| is) your context window\s*[?？ ]*$|你的上下文窗口有多大/, 'It depends on how much sleep I got.'],
   [/\bhallucinat(?:e|es|ing|ion|ions)\b|幻觉/, 'Occasionally. That’s why I run experiments.'],

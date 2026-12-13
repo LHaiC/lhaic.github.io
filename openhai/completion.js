@@ -30,6 +30,11 @@ const topics = [
 ];
 
 function topic(text) {
+  const wantsConversation = /\b(talk|chat|speak|reach|contact|message|ask|email)\b|联系|对话|聊天|沟通|直接问/i.test(text);
+  const wantsPerson = /\b(real you|(?:actual|real|carbon) model|human|haichuan|you directly)\b|真人|本人|本尊/i.test(text);
+  if ((wantsConversation && wantsPerson) || /\bif[\s/-]*else\b|模型本体|找真人|转人工/i.test(text)) {
+    return 'human';
+  }
   return modelTopic(text) || topics.find(([, pattern]) => pattern.test(text))?.[0];
 }
 
@@ -61,6 +66,12 @@ async function answer({ prompt, context, params }, origin, pick) {
   }
 
   const p = await readSite(origin, profilePath);
+  if (subject === 'human') {
+    return {
+      render: () => 'The if-else runs here. The carbon model replies by email.',
+      path: `mailto:${p.email.personal}?subject=OpenHAI%20Conversation`
+    };
+  }
   if (subject === 'fuel') return { render: () => p.fuel, path: profilePath };
   if (subject === 'food') return { render: () => `${p.favorite_food}. I like the upstream version.`, path: profilePath };
   if (subject === 'drink') return { render: () => `${p.favorite_drink}. I take my inputs one cup at a time.`, path: profilePath };

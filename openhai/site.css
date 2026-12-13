@@ -217,3 +217,39 @@ summary { padding: 12px 0; cursor: pointer }
   #summary { display: block; margin: 4px 0 0 16px }
   #options label { overflow-wrap: anywhere }
 }
+
+.mode-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.mode-row { margin-bottom: 18px }
+#mode-label { font-size: 14px; font-weight: 600 }
+.modes {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+}
+.modes::before {
+  content: "";
+  position: absolute;
+  inset: 0 50% 0 0;
+  background: var(--accent);
+  border-radius: 4px;
+  pointer-events: none;
+}
+.modes:has(#ultra[aria-pressed="true"])::before { transform: translateX(100%) }
+.modes button { position: relative; padding: 7px 14px; color: var(--muted); font-size: 14px }
+.modes button[aria-pressed="true"] { color: var(--bg) }
+.modes button:hover:not([aria-pressed="true"]) { color: var(--accent) }
+@media (prefers-reduced-motion: no-preference) {
+  .modes::before { transition: transform .38s cubic-bezier(.4, 0, .2, 1) }
+  .modes button { transition: color .22s ease .04s }
+}
+@media (max-width: 500px) {
+  .modes button { padding-inline: 9px }
+}

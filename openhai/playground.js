@@ -19,6 +19,14 @@ const figure = $('figure');
 let visible = false;
 let idleTimer;
 
+const modes = document.querySelectorAll('.modes button');
+for (const mode of modes) {
+  mode.onclick = () => {
+    for (const button of modes) button.setAttribute('aria-pressed', button === mode);
+    $('#run').title = mode.title;
+  };
+}
+
 for (const tab of document.querySelectorAll('.tabs button')) {
   tab.onclick = () => {
     for (const button of tab.parentElement.children) {
@@ -189,6 +197,8 @@ promptBox.onkeydown = event => {
 $('form').onsubmit = async event => {
   event.preventDefault();
   const body = requestBody();
+  const ultra = $('#ultra').getAttribute('aria-pressed') === 'true';
+  for (const mode of modes) mode.disabled = true;
   $('#stats').hidden = true;
   controls.disabled = preset.disabled = promptBox.disabled = $('#run').disabled = copyResponse.disabled = true;
   $('#run').textContent = 'Running';
@@ -197,9 +207,24 @@ $('form').onsubmit = async event => {
   signal.hidden = reduced.matches;
   playDiagram(true);
   try {
+    const animation = reduced.matches ? null : propagate(signal);
+    if (ultra) {
+      await animation;
+      const to = $('#ultra').dataset.email;
+      const subject = 'OpenHAI Conversation';
+      const message = body.prompt.replace(/\n/g, '\r\n');
+      renderJSON(response, { to, subject, body: body.prompt });
+      response.scrollTop = 0;
+      copyResponse.disabled = false;
+      source.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+      source.textContent = 'Open email draft ↗';
+      source.hidden = false;
+      source.click();
+      return;
+    }
     const [result] = await Promise.all([
       complete(body, location.origin, false, $('#playground').dataset.origin),
-      reduced.matches ? null : propagate(signal)
+      animation
     ]);
     const { mock, ...completion } = result;
     renderJSON(response, completion);
@@ -209,6 +234,7 @@ $('form').onsubmit = async event => {
     $('#previous').disabled = $('#stats').hidden = false;
     $('#stats output').textContent = `Seed ${lastSeed} · ${result.usage.prompt_tokens} in / ${result.usage.completion_tokens} out · ${result.sampling.fingerprint}`;
     source.href = result.source;
+    source.textContent = source.protocol === 'mailto:' ? 'Send email ↗' : 'Open source ↗';
     source.hidden = false;
     copyResponse.disabled = false;
   } catch (error) {
@@ -219,6 +245,7 @@ $('form').onsubmit = async event => {
     signal.getAnimations({ subtree: true }).forEach(a => a.cancel());
     signal.hidden = true;
     $('#run').textContent = 'Run →';
+    for (const mode of modes) mode.disabled = false;
     controls.disabled = preset.disabled = promptBox.disabled = $('#run').disabled = false;
   }
 };

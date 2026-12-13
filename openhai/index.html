@@ -96,6 +96,13 @@ permalink: /openhai/
       <button aria-controls="sdk" aria-pressed="false">SDK &amp; Examples</button>
     </div>
     <div id="playground" data-origin="{{ site.canonical_origin }}">
+      <div class="mode-row">
+        <span id="mode-label">Inference mode</span>
+        <div class="modes" role="group" aria-labelledby="mode-label">
+          <button aria-pressed="true" id="instant">Instant</button>
+          <button aria-pressed="false" id="ultra" data-email="{{ site.author.personal_email }}" title="Run opens a draft in your email app">Ultra</button>
+        </div>
+      </div>
       <form>
         <label for="preset">Preset</label>
         <select id="preset">
