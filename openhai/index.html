@@ -71,6 +71,18 @@ permalink: /openhai/
         <dt>License</dt><dd>{{ model.license }}</dd>
       </dl>
     </div>
+    {% assign card = site.data.openhai.system_card %}
+    <details class="disclosure" id="system-card">
+      <summary>{{ model.id | upcase }} System Card</summary>
+      <h4>Intended use</h4>
+      <p>{{ card.intended_use }}</p>
+      <h4>Known limitations</h4>
+      <ul>{% for item in card.limitations %}<li>{{ item }}</li>{% endfor %}</ul>
+      <h4>Safety &amp; alignment</h4>
+      <p>{{ card.alignment }}</p>
+      <h4>Environmental impact</h4>
+      <p>{{ card.environment }}</p>
+    </details>
   </section>
   <section id="access">
     <h2><span>02</span>Access</h2>

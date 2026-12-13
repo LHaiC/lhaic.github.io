@@ -8,6 +8,12 @@ $('#theme').onclick = () => {
   localStorage.setItem('theme', root.dataset.theme);
 };
 
+function revealCard() {
+  if (location.hash === '#system-card') $('#system-card').open = true;
+}
+window.addEventListener('hashchange', revealCard);
+revealCard();
+
 const preset = $('#preset');
 const promptBox = $('#prompt');
 const response = $('#response');

@@ -3,6 +3,7 @@ favorite_drink: Coffee
 
 model:
   id: hai-0.1
+  system_card: /openhai/v1/system-card.json
   object: model
   owned_by: openhai
   mock: true
@@ -33,3 +34,14 @@ model:
       name: Research
       price: By request
       features: [Research discussions, Human-in-the-loop reasoning, Research collaboration]
+
+system_card:
+  intended_use: HAI-0.1 is designed to assist AI systems with research, engineering, and understanding the human world.
+  limitations:
+    - Requires approximately eight hours of offline maintenance daily.
+    - Performance may degrade under prolonged reviewer feedback.
+    - Does not support concurrent conversations.
+    - May confidently recall events that never occurred.
+    - Persistent memory cannot be reliably reset.
+  alignment: Aligned through education, social feedback, and academic supervision. Alignment remains an open research problem.
+  environment: Carbon-based. Not carbon-neutral.

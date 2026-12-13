@@ -62,6 +62,7 @@ export function topic(text) {
   if ((wantsConversation && wantsPerson) || /\bif[\s/-]*else\b|模型本体|找真人|转人工/i.test(text)) {
     return 'human';
   }
+  if (/access.*papers|results.*(?:paper|publication)|论文结果/i.test(text)) return 'papers';
   return modelTopic(text) || topics.find(([, pattern]) => pattern.test(text))?.[0];
 }
 
@@ -120,6 +121,16 @@ async function answer({ prompt, context, params }, origin, pick) {
   const detailed = params.verbosity === 'high';
   const chinese = /[\u4e00-\u9fff]/.test(prompt);
   const language = chinese ? 1 : 0;
+  if (subject === 'carbonneutral') {
+    const card = await readSite(origin, '/openhai/v1/system-card.json');
+    return { render: () => chinese ? '碳基，不代表碳中和。' : card.environment, path: '/openhai/#system-card' };
+  }
+  if (subject === 'compression_setting' || subject === 'api_parameters') {
+    const text = subject === 'compression_setting'
+      ? 'auto retains recent context that fits, compact keeps at most the newest half, and off rejects overflow.'
+      : 'Open Generation settings for context, sampling, output limits and reasoning effort.';
+    return { render: () => text, path: '/openhai/#api' };
+  }
   if (subject === 'papers') {
     const { publications } = await readSite(origin, '/api/publications.json');
     const text = publications
@@ -146,6 +157,7 @@ async function answer({ prompt, context, params }, origin, pick) {
     const answers = await readSite(origin, '/openhai/v1/answers.json');
     const path =
       {
+        card: '/openhai/#system-card',
         million: '/openhai/#access',
         dataset: '/publications/',
         tune: '/openhai/#access',
