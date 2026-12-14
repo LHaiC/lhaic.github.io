@@ -1,4 +1,5 @@
-import { loadClassifier, predict } from './inference.js';
+import { isTask, followUp } from './router.js';
+import { loadCosine } from './subword.js';
 import { modelTopic, modelReply } from './model-questions.js';
 import { effortDepth, prepare, sampler, limitOutput } from './sampling.js';
 
@@ -20,9 +21,9 @@ export async function readSite(origin, path) {
 
 const topics = [
   ['fuel', /what (?:do you run on|powers you|fuels you)|动力来源/i],
-  ['food', /\bfood\b|(?:like|love|prefer) to eat|喜欢吃|最爱的食物/i],
+  ['food', /\bfood\b|(?:like|love|prefer) to eat|喜欢吃|爱吃|最爱的食物/i],
   ['drink', /\b(?:drinks?|beverages?)\b|喜欢喝|饮料/i],
-  ['papers', /\b(papers?|publications?)\b|research work|论文|发表/i],
+  ['papers', /research work|发表/i],
   ['contact', /contact|email|collab|联系|合作|邮箱/i],
   ['languages', /programming|languages?|skills?|编程|技能/i],
   ['cv', /\bcv\b|resume|education|简历|教育/i],
@@ -35,18 +36,22 @@ const topics = [
 ];
 
 let classifier;
+let weights;
 export function installModel(buffer) {
-  classifier = Promise.resolve(loadClassifier(buffer));
+  weights = buffer;
+  classifier = undefined;
 }
-async function browserModel() {
-  const response = await fetch(new URL('./models/reflex-v1.bin', import.meta.url));
+async function loadWeights() {
+  if (weights) return loadCosine(weights);
+  const response = await fetch(new URL('./models/subword-v2.bin', import.meta.url));
   if (!response.ok) throw new SiteDataError('Could not load model');
-  return loadClassifier(await response.arrayBuffer());
+  return loadCosine(await response.arrayBuffer());
 }
 
 // Drop explicitly excluded topics before both keyword and learned routing.
 function activeQuestion(text) {
-  const skip = /\b(skip|ignore|disregard|never mind|forget about|don't answer|do not answer)\b|不用回答|不要回答|忽略|跳过|别回答|不用管|先不谈/i;
+  const skip =
+    /\b(skip|ignore|disregard|never mind|forget about|don't answer|do not answer)\b|不用回答|不要回答|忽略|跳过|别回答|不用管|先不谈/i;
   const prefix = skip.exec(text);
   if (!prefix) return text;
   const clause = text.slice(prefix.index + prefix[0].length).trim();
@@ -55,14 +60,15 @@ function activeQuestion(text) {
 }
 
 export function topic(text) {
+  if (isTask(text)) return null;
   const wantsConversation =
-    /\b(talk|chat|speak|reach|contact|message|ask|email)\b|联系|对话|聊天|沟通|直接问/i.test(text);
+    /\b(talk|chat|speak|reach|contact|message|ask|email)\b|联系|对话|聊天|沟通|直接问|回复/i.test(text);
   const wantsPerson =
     /\b(real you|(?:actual|real|carbon) model|human|haichuan|you directly)\b|真人|本人|本尊/i.test(text);
   if ((wantsConversation && wantsPerson) || /\bif[\s/-]*else\b|模型本体|找真人|转人工/i.test(text)) {
     return 'human';
   }
-  if (/access.*papers|results.*(?:paper|publication)|论文结果/i.test(text)) return 'papers';
+  if (/\b(papers?|publications?)\b|论文/i.test(text)) return 'papers';
   return modelTopic(text) || topics.find(([, pattern]) => pattern.test(text))?.[0];
 }
 
@@ -99,19 +105,42 @@ const modelTopics = new Set([
   'api'
 ]);
 
-export async function resolveTopic(prompt) {
+export function resolveWith(prompt, classify) {
   const question = activeQuestion(prompt);
+  if (question !== prompt && isTask(prompt)) return null;
   const matched = topic(question);
-  if (matched) return matched;
-  classifier ??= browserModel();
-  return predict(await classifier, question);
+  return matched === undefined ? classify(question) : matched;
 }
 
-async function answer({ prompt, context, params }, origin, pick) {
+async function classifyQuestion(question) {
+  classifier ??= loadWeights();
+  const result = (await classifier)(question);
+  return result.accepted ? result.label : undefined;
+}
+
+export function resolveTopic(prompt) {
+  return resolveWith(prompt, classifyQuestion);
+}
+
+async function answer({ prompt, context, params, previous }, origin, pick) {
   // Effort controls how many recent lines can resolve a follow-up question.
   const depth = effortDepth[params.reasoning_effort];
-  let subject = await resolveTopic(prompt);
-  if (!subject && depth) {
+  let subject;
+  let answers;
+  const transition = depth && previous && followUp(prompt.trim());
+  if (transition) {
+    const [from, to] = transition;
+    answers = await readSite(origin, '/openhai/v1/answers.json');
+    if (answers[from].includes(previous)) subject = to;
+  }
+  subject ??= await resolveTopic(prompt);
+  if (
+    subject === undefined &&
+    depth &&
+    /^(?:and |so )?(?:tell me more|more|go on|continue|elaborate|what else|why|再说说|继续|详细点|还有呢|为什么)[?？!.。 ]*$/i.test(
+      prompt.trim()
+    )
+  ) {
     for (const line of context.split('\n').reverse().slice(0, depth)) {
       subject = topic(line);
       if (subject) break;
@@ -123,12 +152,16 @@ async function answer({ prompt, context, params }, origin, pick) {
   const language = chinese ? 1 : 0;
   if (subject === 'carbonneutral') {
     const card = await readSite(origin, '/openhai/v1/system-card.json');
-    return { render: () => chinese ? '碳基，不代表碳中和。' : card.environment, path: '/openhai/#system-card' };
+    return {
+      render: () => (chinese ? '碳基，不代表碳中和。' : card.environment),
+      path: '/openhai/#system-card'
+    };
   }
   if (subject === 'compression_setting' || subject === 'api_parameters') {
-    const text = subject === 'compression_setting'
-      ? 'auto retains recent context that fits, compact keeps at most the newest half, and off rejects overflow.'
-      : 'Open Generation settings for context, sampling, output limits and reasoning effort.';
+    const text =
+      subject === 'compression_setting'
+        ? 'auto retains recent context that fits, compact keeps at most the newest half, and off rejects overflow.'
+        : 'Open Generation settings for context, sampling, output limits and reasoning effort.';
     return { render: () => text, path: '/openhai/#api' };
   }
   if (subject === 'papers') {
@@ -154,7 +187,7 @@ async function answer({ prompt, context, params }, origin, pick) {
   }
 
   if (subject && !profileTopics.has(subject)) {
-    const answers = await readSite(origin, '/openhai/v1/answers.json');
+    answers ??= await readSite(origin, '/openhai/v1/answers.json');
     const path =
       {
         card: '/openhai/#system-card',
@@ -254,8 +287,15 @@ function fallback(chinese, pick) {
   );
 }
 
-export async function complete(body, origin, chat = false, sourceOrigin = origin) {
+export async function complete(body, origin, chat = false, sourceOrigin = origin, lastReply) {
   const request = prepare(body, chat);
+  if (chat) {
+    const prior = body.messages[body.messages.length - 2];
+    if (prior?.role === 'assistant' && request.context.endsWith(prior.content))
+      request.previous = prior.content;
+  } else {
+    request.previous = lastReply ?? request.context.trim().split('\n').at(-1);
+  }
   const { pick, seed, fingerprint } = sampler(request);
   const { render, path } = await answer(request, origin, pick);
   const nonce = Array.from(crypto.getRandomValues(new Uint8Array(16)), (byte) =>

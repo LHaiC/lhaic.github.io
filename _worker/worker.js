@@ -1,5 +1,5 @@
 import { handleMcp } from './mcp.js';
-import weights from '../openhai/models/reflex-v1.bin';
+import weights from '../openhai/models/subword-v2.bin';
 import { ParameterError } from '../openhai/sampling.js';
 import { installModel, SiteDataError, complete, modelsPath, profilePath, readSite } from '../openhai/completion.js';
 

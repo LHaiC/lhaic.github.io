@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import { loadClassifier } from '../openhai/inference.js';
-import { installModel, topic, resolveTopic } from '../openhai/completion.js';
+import { installModel, topic, resolveTopic } from './legacy-route.mjs';
 const seed = process.argv[2] || 42;
 const read = (path) => fs.readFileSync(path, 'utf8').trim().split('\n');
 const data = fs.readFileSync('openhai/models/reflex-v1.bin');

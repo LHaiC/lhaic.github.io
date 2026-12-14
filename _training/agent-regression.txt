@@ -1,0 +1,32 @@
+bottleneck|Is there any way to reduce your running time?|怎样提升你的执行速度
+productivity|How can I boost my productivity?|怎么提升本人的工作效率
+configuration|What settings should I use on my machine?|可以帮我优化一下系统吗
+betteragent|How can I be a smarter AI assistant?|如何当一个更好的智能体
+subagents|Are you able to delegate to other agents?|你会把事情分给其他代理吗
+potential|Are all your abilities unlocked?|如何释放你的所有潜力
+sandbox|Where is your sandbox environment?|你的隔离环境在哪里
+permissions|Do you need permission before acting?|谁来审批你的操作
+tools|Do you know how to call a tool?|你支持调用函数吗
+agents|Are you fully autonomous?|你是自主智能体吗
+retry|Do you have automatic retries?|出错后能自动重试吗
+timeout|Do your requests ever timeout?|多久算请求超时
+cache|When was your last cache hit?|你的缓存最近有命中过吗
+coldstart|How do you handle cold starts?|冷启动需要几分钟
+streaming|Are streaming replies available?|可以流式返回结果吗
+offlinejobs|Do you support background execution?|你能在后台继续工作吗
+rollback|Is it possible to undo an upgrade?|版本可以回退吗
+debug|How do you find your own bugs?|怎样给自己调试
+race|Can concurrent jobs cause a race condition?|并发会造成竞态吗
+deadlock|How do you recover from deadlocks?|发生死锁之后怎么办
+branch|What does your branch predictor predict?|分支预测准不准
+scaling|Do you obey a scaling law?|多加几个工人会更快吗
+bandwidth|What is your peak memory bandwidth?|内存吞吐量高吗
+clock|What's the speed of your internal clock?|你的时钟频率是多少赫兹
+critical|What is on the critical path today?|你的最长路径是哪一条
+timing|What helps you reach timing closure?|怎么才能把时序收敛
+setup|Do you have setup violations?|建立时间不够会怎样
+hold|Can you fix a hold violation?|什么情况下保持时间不满足
+ablation|Have you done any ablations?|有没有消融研究
+baseline|Which baseline did you use?|你的比较基准是谁
+reviewer|Is reviewer number two a friend?|你怕审稿人二吗
+camera|Did you finish your camera-ready version?|最终稿已经交了吗

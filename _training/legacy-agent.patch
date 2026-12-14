@@ -1,0 +1,76 @@
+--- a/model-questions.js
++++ b/model-questions.js
+@@ -2,6 +2,42 @@
+ const patterns = [
+   ['compression_setting', /compression (parameter|setting|option)|压缩参数/],
+   ['api_parameters', /api parameters|api 参数|接口参数/],
++  ['swarm_budget', /(?:2,?000|2k|两千|2000).*?(?:pro\b|accounts?|账号|预算)|(?:pro accounts?|账号).*?(?:advisor|导师)|(?:advisor|导师).*?(?:budget|pro accounts?|账号|预算)/],
++  ['swarm_one', /how many (?:gpt )?pro accounts.*need|需要多少.*pro.*账号|一个\s*pro\s*账号/],
++  ['swarm', /(?:2,?000|2k|100|两千|一百)\s*(?:个\s*)?(?:sub ?agents?|agents?|智能体)|agent swarm|智能体集群/],
++  // Persona questions only. Keep real API settings and research queries distinct.
++  ['bottleneck', /\b128 sub ?agents?\b|make you (?:run )?faster|speed you up|your (?:performance bottleneck|running time)|128\s*个?子代理|让你.{0,4}(?:快|提速)|你的执行速度/],
++  ['productivity', /\b(productivity|persistent mode)\b|get more done|持久模式|提升.{0,8}效率|提高.{0,4}效率|效率更高/],
++  ['configuration', /optimi[sz]e my (?:system|setup)|recommended configuration|configuration.*recommend|settings.*my (?:system|machine)|优化.{0,4}系统|推荐配置|系统.*配置/],
++  ['betteragent', /better (?:ai|agent)|smarter ai|agents md|(?:更好|优秀).{0,4}(?:ai|智能体)/],
++  ['subagents', /\bsub ?agents?\b|delegate to .*agents|子代理|子智能体|分给其他代理/],
++  ['potential', /full potential|unlock.*(?:potential|capabilities)|abilities unlocked|潜能|你的.{0,3}潜力/],
++  ['sandbox', /\bsandbox\b|沙箱|隔离环境/],
++  ['permissions', /permission model|approval policy|need permission|approves your|审批|批准|权限模型/],
++  ['tools', /(?:tool|function) calling|(?:call|invoke) (?:a |external )?(?:tools?|functions?)\b|(?:工具|函数)调用|调用(?:外部)?(?:工具|函数)/],
++  ['agents', /\b(autonomous|autonomously|agentic)\b|自主运行|自主智能体|独立行动/],
++  ['retry', /\b(retry|retries)\b|重试/],
++  ['timeout', /\btime ?outs?\b|超时/],
++  ['cache', /cache (?:hit|invalidation)|invalidate.*cache|缓存.*(?:命中|失效|清空)/],
++  ['coldstart', /cold starts?|warm up|冷启动|开机预热/],
++  ['streaming', /\bstreaming\b|stream (?:responses|replies)|流式|边想边输出/],
++  ['offlinejobs', /background (tasks?|jobs?|execution)|in the background|后台/],
++  ['rollback', /roll ?back|revert to|undo an upgrade|回滚|版本.*回退|退回.*版本/],
++  ['debug', /\bdebug(?:ging|s)?\b|调试|排查.*bug|find.*own bugs/],
++  ['race', /race conditions?|data races?|竞态|数据竞争/],
++  ['deadlock', /\bdeadlocks?\b|死锁/],
++  ['branch', /branch predict|predicting branches|分支预测|预测分支/],
++  ['scaling', /strong scaling|scaling laws?|scale with more workers|强扩展|缩放定律|多加.*工人/],
++  ['bandwidth', /memory bandwidth|bandwidth.*memory|(?:内存|读写)(?:带宽|吞吐量)/],
++  ['clock', /clock (frequency|speed)|how fast.*clock|speed.*clock|主频|时钟.*(?:频率|赫兹)/],
++  ['critical', /critical path|path is critical|关键路径|最长路径/],
++  ['timing', /timing closure|close timing|时序.*收敛/],
++  ['setup', /setup (?:time|violation)|建立(?:时间|违例)/],
++  ['hold', /hold (?:time|violation)|保持(?:时间|违例)/],
++  ['ablation', /\bablat(?:e|ions?)\b|消融/],
++  ['baseline', /\bbaseline\b|compare yourself against|基线|对照组|比较基准/],
++  ['reviewer', /reviewer (?:#?2|two|number two)|二号审稿人|审稿人二/],
++  ['camera', /camera ready|final manuscript|终稿|最终稿|最后的稿子/],
+   ['access', /research access|申请科研交流/],
+   ['card', /(?:model|system) card|known limitations|模型卡|系统卡|已知局限/],
+   ['status', /system status|systems operational|service status|系统状态|运行状态/],
+--- a/completion.js
++++ b/completion.js
+@@ -22,7 +22,7 @@
+   ['fuel', /what (?:do you run on|powers you|fuels you)|动力来源/i],
+   ['food', /\bfood\b|(?:like|love|prefer) to eat|喜欢吃|最爱的食物/i],
+   ['drink', /\b(?:drinks?|beverages?)\b|喜欢喝|饮料/i],
+-  ['papers', /\b(papers?|publications?)\b|research work|论文|发表/i],
++  ['papers', /research work|发表/i],
+   ['contact', /contact|email|collab|联系|合作|邮箱/i],
+   ['languages', /programming|languages?|skills?|编程|技能/i],
+   ['cv', /\bcv\b|resume|education|简历|教育/i],
+@@ -62,7 +62,7 @@
+   if ((wantsConversation && wantsPerson) || /\bif[\s/-]*else\b|模型本体|找真人|转人工/i.test(text)) {
+     return 'human';
+   }
+-  if (/access.*papers|results.*(?:paper|publication)|论文结果/i.test(text)) return 'papers';
++  if (/\b(papers?|publications?)\b|论文/i.test(text)) return 'papers';
+   return modelTopic(text) || topics.find(([, pattern]) => pattern.test(text))?.[0];
+ }
+
+@@ -111,6 +111,10 @@
+   // Effort controls how many recent lines can resolve a follow-up question.
+   const depth = effortDepth[params.reasoning_effort];
+   let subject = await resolveTopic(prompt);
++  if (depth && /who (?:would |will )?pa(?:y|id)|what did .*advisor say|how much would that cost|谁.*(?:付钱|出钱|买单)|导师.*(?:说|反应)/i.test(prompt)) {
++    const previous = context.split('\n').slice(-depth).reverse().find(line => line.trim());
++    if (previous && topic(previous) === 'swarm') subject = 'swarm_budget';
++  }
+   if (!subject && depth) {
+     for (const line of context.split('\n').reverse().slice(0, depth)) {
+       subject = topic(line);

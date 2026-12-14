@@ -1,0 +1,32 @@
+bottleneck|How can we speed you up?|能让你跑快一些吗
+productivity|How can I get more done in less time?|我想让自己的工作效率更高
+configuration|Which configuration would you recommend for my system?|我的系统应该怎么配置
+betteragent|Any tips on being a better agent?|怎么做一个优秀的智能体
+subagents|Could you launch a few sub-agents?|你能派几个子代理出来吗
+potential|How can I unlock your capabilities?|怎样激发你的潜能
+sandbox|Is your code executed in a sandbox?|你是在沙箱里面运行吗
+permissions|Who approves your actions?|你做事需要谁批准
+tools|Can you invoke external functions?|你可以调用外部工具吗
+agents|Can you act autonomously?|你可以独立行动吗
+retry|What happens if I retry a request?|失败以后你会重试几次
+timeout|When does a request time out?|请求多久会超时
+cache|How do you invalidate your cache?|缓存什么时候清空
+coldstart|How long does it take you to warm up?|开机预热要等多久
+streaming|Do you have streaming support?|能边想边输出吗
+offlinejobs|Can you keep working in the background?|任务可以放到后台吗
+rollback|Can you revert to an earlier version?|能退回上个版本吗
+debug|What do you do to debug your own code?|你平常怎么排查自己的bug
+race|Do you suffer from data races?|有没有遇到过数据竞争
+deadlock|Can two requests cause a deadlock?|你有没有碰到死锁
+branch|Are you good at predicting branches?|你是怎样预测分支的
+scaling|How well do you scale with more workers?|你的强扩展性如何
+bandwidth|How much bandwidth does your memory have?|你的读写带宽有多大
+clock|How fast is your clock?|模型的时钟跑多少赫兹
+critical|Which path is critical for you?|哪个环节是关键路径
+timing|Can you close timing before the deadline?|你的时序能收敛吗
+setup|When does a setup time violation occur?|何时会出现建立违例
+hold|What causes hold time violations?|为什么有保持时间问题
+ablation|Which component did you ablate?|你消融掉了什么
+baseline|What do you compare yourself against?|用谁做基线
+reviewer|How do you deal with reviewer #2?|你怎么看二号审稿人
+camera|Is the final manuscript ready yet?|你准备好最后的稿子了吗

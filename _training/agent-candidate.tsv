@@ -1,0 +1,32 @@
+bottleneck|make you faster;speed you up;128 subagents|让你更快;加速你;128个子代理|performance bottleneck|how can I make you faster|怎么让你更快
+productivity|improve my productivity;persistent mode|提高效率;持久模式|my productivity|how do I improve my productivity|怎么提高我的效率
+configuration|optimize my system;recommended configuration|优化系统;推荐配置|system configuration|can you optimize my system|你能优化我的系统吗
+betteragent|become a better ai;agents.md|更好的ai;优秀的智能体|better agent|how do I become a better AI|如何成为更好的AI
+subagents|spawn subagents;subagents|子代理;子智能体|spawn agents|can you spawn subagents|你能创建子代理吗
+potential|full potential;unlock potential|解锁潜能;全部潜力|your potential|how do I unlock your full potential|如何解锁你的全部潜力
+sandbox|your sandbox;isolation environment|沙箱;隔离环境|sandbox mode|do you have a sandbox|你有沙箱吗
+permissions|permission model;approval policy|权限模型;审批策略|permission policy|what is your approval policy|权限模型是什么
+tools|tool calling;function calling|工具调用;函数调用|call tools|do you support tool calling|支持工具调用吗
+agents|agentic;autonomous agent|自主智能体;自主运行|autonomous mode|are you an autonomous agent|你能自主运行吗
+retry|retry policy;retry failed requests|重试策略;重试机制|retry logic|what is your retry policy|重试策略是什么
+timeout|request timeout;time out|请求超时;超时时间|timeout policy|what is your request timeout|超时时间多久
+cache|cache hit;cache invalidation|缓存命中;缓存失效|cache policy|what is a cache hit|什么是缓存命中
+coldstart|cold start;warm up time|冷启动;预热时间|startup time|how long is a cold start|冷启动多久
+streaming|streaming inference;stream responses|流式输出;流式推理|streaming mode|can you stream responses|支持流式输出吗
+offlinejobs|background tasks;background jobs|后台任务;后台运行|background work|can you run background tasks|能做后台任务吗
+rollback|roll back;rollback|版本回滚;回滚|rollback policy|can you roll back|支持回滚吗
+debug|debug yourself;debugging process|自我调试;调试自己|debug mode|how do you debug yourself|怎么调试自己
+race|race condition;data race|竞态条件;数据竞争|race conditions|what is a race condition|什么是竞态条件
+deadlock|deadlock;deadlocked|死锁;避免死锁|deadlock recovery|do you ever deadlock|你会死锁吗
+branch|branch prediction;branch predictor|分支预测;预测分支|branch accuracy|how does branch prediction work|分支预测怎么做
+scaling|strong scaling;scaling law|强扩展;缩放定律|scaling laws|what is your scaling law|你的缩放定律
+bandwidth|memory bandwidth;io bandwidth|内存带宽;读写带宽|bandwidth limit|what is your memory bandwidth|内存带宽是多少
+clock|clock frequency;clock speed|时钟频率;主频|your clock|what clock frequency do you use|你的主频是多少
+critical|critical path;longest path|关键路径;最长路径|your critical path|what is your critical path|你的关键路径是什么
+timing|timing closure;close timing|时序收敛;收敛时序|timing signoff|how do you achieve timing closure|你怎么做时序收敛
+setup|setup violation;setup time|建立时间;建立违例|setup slack|what is a setup violation|什么是建立时间违例
+hold|hold violation;hold time|保持时间;保持违例|hold slack|what is a hold violation|什么是保持时间违例
+ablation|ablation study;ablation experiment|消融实验;消融研究|ablation results|did you run an ablation study|做过消融实验吗
+baseline|strongest baseline;your baseline|对照组;基线模型|comparison baseline|what is your strongest baseline|你的对照组是谁
+reviewer|reviewer two;reviewer 2|审稿人二;二号审稿人|second reviewer|who is reviewer two|二号审稿人是谁
+camera|camera ready;final manuscript|终稿;最终稿|camera ready version|when is the camera ready|终稿什么时候交

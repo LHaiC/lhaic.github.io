@@ -1,7 +1,7 @@
 // Run from the repository root. Additional arguments are packed candidate files.
 import fs from 'node:fs';
 import { loadClassifier } from '../openhai/inference.js';
-import { installModel, resolveTopic, topic } from '../openhai/completion.js';
+import { installModel, resolveTopic, topic } from './legacy-route.mjs';
 
 const questions = fs.readFileSync('_training/card-probes.txt', 'utf8').trim().split('\n')
   .flatMap(row => {

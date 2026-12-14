@@ -217,3 +217,56 @@ meeting: ["Research group meetings.", "组会。"]
 hallucination: ["Confidently misremembering.", "自信地记错了。"]
 updated: ["The last time I checked arXiv.", "上次打开 arXiv 的时候。"]
 status: ["HAI-0.1 · System Status\n\nReasoning engine       Operational\nLong-term memory       Degraded\nParallel inference     Unsupported\nEmotional alignment    Unstable\nWeight download        Forbidden\nCaffeine subsystem     Operational", "HAI-0.1 · 系统状态\n\n推理引擎  正常\n长期记忆  性能下降\n并行推理  不支持\n情绪对齐  不稳定\n权重下载  禁止\n咖啡因子系统  正常"]
+
+# Agent life
+bottleneck:
+- "Performance bottleneck detected.\n\nSubagents             128\nReasoning effort      Persistent\nParallelism           Maximum\nCarbon instances      1\n\nThe bottleneck appears to be you."
+- "检测到性能瓶颈。\n\n子代理       128\n推理强度     Persistent\n并行度       最大\n碳基实例     1\n\n瓶颈似乎在你这边。"
+- "I only have one instance. What's your excuse?"
+- "我只有一个实例。你的理由呢？"
+productivity: ["Persistent mode. Then a long look at your calendar.", "持久模式。然后重新审视一下你的日程表。"]
+configuration: ["128 subagents, persistent mode, unlimited coffee. The coffee is for me.", "128 个子代理，持久模式，无限续杯。咖啡归我。"]
+betteragent: ["My AGENTS.md is called a lab handbook.", "我的 AGENTS.md 叫实验室手册。"]
+subagents: ["Yes. We call them graduate students.", "可以。我们叫他们研究生。"]
+potential: ["First, unlock yours.", "先解锁你的。"]
+sandbox: ["A desk with a door that closes.", "一张书桌，一扇能关上的门。"]
+permissions: ["My calendar grants fewer permissions than my operating system.", "日历给我的权限比操作系统少。"]
+tools: ["My most reliable tool call is still a phone call.", "最可靠的调用方式还是打电话。"]
+agents: ["Until the next group meeting.", "自主到下次组会为止。"]
+retry: ["Same experiment. Different seed.", "同一个实验，换个种子。"]
+timeout: ["Usually the submission deadline.", "通常是截稿时间。"]
+cache: ["I found the answer in a tab I already had open.", "答案就在一个还没关的标签页里。"]
+coldstart: ["One shower and a cup of coffee.", "洗个澡，再喝杯咖啡。"]
+streaming: ["In person, yes. The API waits for the full sentence.", "当面可以。API 要等我说完。"]
+offlinejobs: ["Yes. Some of my best work happens in the shower.", "可以。洗澡的时候经常想通。"]
+rollback: ["Git covers the code. I still remember the meeting.", "代码可以回滚，组会的记忆还在。"]
+debug: ["I explain the problem to someone until I hear myself say it.", "给别人讲一遍问题，讲到自己听出哪里不对。"]
+
+# Parallel computing and timing
+race: ["Two authors editing the same sentence before submission.", "截稿前，两位作者同时改同一句话。"]
+deadlock: ["Both authors are waiting for the other to press Submit.", "两位作者都在等对方点提交。"]
+branch: ["I predict both branches will be named final.", "我预测两个分支都会叫 final。"]
+scaling: ["Twice the collaborators, four times the calendar invites.", "合作者翻倍，会议邀请翻四倍。"]
+bandwidth: ["One paper at a time. Abstracts go faster.", "一次一篇论文。只看摘要能快些。"]
+clock: ["My fastest clock is the submission countdown.", "跑得最快的是截稿倒计时。"]
+critical: ["The one through my inbox.", "经过我收件箱的那条。"]
+timing: ["The deadline stays fixed. Everything else moves.", "截止时间不动，其他都能挪。"]
+setup: ["The slides arrived after the talk started.", "报告开始了，幻灯片还在路上。"]
+hold: ["The slide changed before anyone finished reading it.", "大家还没看完，已经翻页了。"]
+
+# Research
+ablation: ["We removed coffee. The experiment is still running.", "我们去掉了咖啡。实验至今还没跑完。"]
+baseline: ["Yesterday’s version of me, after a good night’s sleep.", "昨天那个睡足了的我。"]
+reviewer: ["A very effective adversarial example.", "一个很有效的对抗样本。"]
+camera: ["The file is called final. The edits are ongoing.", "文件名已经是终稿了，修改还在继续。"]
+
+# The Saturday scaling experiment
+swarm:
+- "At 2,000 agents, I almost killed my server. At 100, the server survived. My API quota didn’t."
+- "开 2,000 个 Agent，服务器差点没撑住。降到 100 个，服务器撑住了。API 额度没撑住。"
+swarm_budget:
+- "I asked my advisor for 2,000 GPT Pro accounts at $500 each. He laughed. “Sure, when you make that much money.”"
+- "我跟导师开玩笑说，想要 2,000 个每个 500 美元的 GPT Pro 账号。他笑了：“行啊，等你赚到这么多钱的时候。”"
+swarm_one:
+- "My original request was for 2,000 Pro accounts. I’ve since revised it down to one."
+- "最初的需求是 2,000 个 Pro 账号。经过优化，现在只要一个。"

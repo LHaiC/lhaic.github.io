@@ -64,6 +64,7 @@ function renderJSON(element, value) {
 const controls = $('#controls');
 const context = $('#context');
 let lastPrompt;
+let lastReply;
 let lastSeed;
 
 for (const [name, spec] of Object.entries(settings)) {
@@ -121,6 +122,7 @@ function updateRequest() {
 controls.oninput = updateRequest;
 $('#reset').onclick = () => {
   context.value = '';
+  lastReply = undefined;
   for (const [name, spec] of Object.entries(settings)) {
     const input = controls.elements[name];
     input.value = spec.value ?? '';
@@ -235,13 +237,14 @@ $('form').onsubmit = async event => {
       return;
     }
     const [result] = await Promise.all([
-      complete(body, location.origin, false, $('#playground').dataset.origin),
+      complete(body, location.origin, false, $('#playground').dataset.origin, lastReply),
       animation
     ]);
     const { mock, ...completion } = result;
     renderJSON(response, completion);
     response.scrollTop = 0;
     lastPrompt = body.prompt;
+    lastReply = result.choices[0].text;
     lastSeed = result.sampling.seed;
     $('#previous').disabled = $('#stats').hidden = false;
     $('#stats output').textContent = `Seed ${lastSeed} · ${result.usage.prompt_tokens} in / ${result.usage.completion_tokens} out · ${result.sampling.fingerprint}`;

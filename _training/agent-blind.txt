@@ -1,0 +1,32 @@
+bottleneck|Can you run a little faster?|如何帮你提速
+productivity|What's your best productivity tip for me?|怎样才能事半功倍
+configuration|How would you configure my workstation?|帮我配下电脑
+betteragent|Teach me to be a better AI.|给新手智能体一些建议
+subagents|How many assistants can you spawn?|你能开多少个子智能体
+potential|How do I access your full potential?|怎样才能让你火力全开
+sandbox|Are you sandboxed?|隔离环境长什么样
+permissions|Whose permission do you need?|哪些操作需要审批
+tools|Can you call tools by yourself?|你会使用工具吗
+agents|Do you operate without supervision?|你能自主运行多久
+retry|Can a failed run be retried?|失败了会再试吗
+timeout|How much time before the timeout?|等多久才会超时
+cache|Do you cache anything?|你怎么管理缓存
+coldstart|What's the cold-start delay?|从开机到清醒需要多久
+streaming|Can I stream your replies?|支持流式响应吗
+offlinejobs|Can work continue in the background?|你会在后台工作吗
+rollback|How far back can we roll back?|能否回滚到昨天
+debug|Who debugs you?|出了问题你怎么调试
+race|Do your threads ever race?|出现竞态条件了怎么办
+deadlock|What would deadlock look like?|请举一个死锁的例子
+branch|How good are you at branch prediction?|你也做分支预测吗
+scaling|Does adding workers speed you up?|你的缩放定律是什么
+bandwidth|What is the bandwidth of your memory?|你的记忆传输速率呢
+clock|What's the clock speed of HAI?|你的主频有多高
+critical|Which is your longest path?|哪里是你的关键路径
+timing|Can you get timing to close?|你靠什么实现时序收敛
+setup|When is setup time too short?|你遇到过建立违例么
+hold|What is a hold-time failure?|保持时间怎么算
+ablation|Can you show an ablation experiment?|消融实验去掉了哪个模块
+baseline|Who is your baseline model?|跟谁做对照
+reviewer|What about reviewer 2?|审稿人二是什么样
+camera|What does camera ready mean to you?|交了终稿还要改吗

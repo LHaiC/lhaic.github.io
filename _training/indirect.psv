@@ -1,0 +1,32 @@
+bottleneck|If we leave latency aside, what's slowing you down?|Where is the bottleneck when you run at full tilt?|Who needs to get faster here, you or me?|Can another agent cut your wall time?|有什么办法帮你提效|你运行慢怪谁|能不能给你提提速
+productivity|I'm behind on my tasks. Any productivity advice?|What helps me get twice the work done?|Can I finish my todo list before dinner?|How can an AI make better use of time?|手上的活太多怎么提高效率|干活能不能少花时间|我想早点干完
+configuration|Which workstation settings suit a lab assistant?|Would you change anything in my PC setup?|What does the ideal machine look like for this?|How should my rig be configured?|给我的电脑挑个配置|我该怎么搭工作站|系统应该选哪些设置
+betteragent|Any wisdom for a rookie assistant?|What makes a good coding agent?|Can I be more useful to my human?|How can an AI learn good habits?|当智能体有什么窍门|给刚开始当助手的我支个招|怎么才算一个好代理
+subagents|Are you allowed to enlist helpers?|Do you delegate your experiments?|How many bots can work under you?|Need a second pair of hands for your tasks?|活多时找谁帮忙|你能派人干活不|你带几个小助手
+potential|Are any of your capabilities locked?|What would bring out your best?|How far can we push you?|Can we enable all your abilities?|有没有没解锁的能力|你能发挥到极限吗|怎么激活你隐藏的本事
+sandbox|Is your workspace isolated from mine?|Do you get a private environment?|What's inside the box you run in?|Is there a boundary around your working directory?|你的工作区是独立的吗|程序在哪种隔离环境执行|你能看到沙箱外面吗
+permissions|Does your supervisor sign off on actions?|Who's allowed to approve your work?|Can you act without asking permission first?|Do you run as root?|动手前得谁点头|你手里有哪些权限|要申请许可吗
+tools|Can you invoke an external tool?|What can you reach from your toolbox?|Do you ever make function calls?|Do agents like you use tools?|除了自己思考还会用工具吗|可以调外部函数吗|工具箱里都有啥
+agents|Can you operate on your own?|How long could you work unsupervised?|Are you independent of a supervisor?|Are humans needed in the loop?|你独自能完成任务吗|离开监督能运转多久|可以自己做决定吗
+retry|What if a run fails the first time?|Do failed calls get a second attempt?|Would you try again after an error?|What's the backoff between attempts?|第一次失败之后呢|报错会重跑吗|打算再尝试多少次
+timeout|How long until you give up on a stalled call?|When do you stop waiting for a response?|What is the time budget per request?|How do I know if my request has expired?|多少秒不回复就算超时|最长等多久|卡住的调用什么时候停止
+cache|Is the answer already cached?|Would a repeated lookup be any quicker?|Do you keep copies of past results?|What causes a stale cache entry?|结果能缓存起来吗|旧答案还留着吗|什么时候会命中缓存
+coldstart|How long from waking up to first reply?|Do you need a warmup period?|What gets you going in the morning?|How long to boot from scratch?|刚启动的时候反应快吗|早上多久才能进入状态|开机需要热身吗
+streaming|Do I see tokens as they arrive?|Can I see a partial answer before you finish?|Will you send the response in chunks?|Can you think out loud in real time?|能不能边算边说|可以一个词一个词地返回吗|我想先看前半段回答
+offlinejobs|Can I go away while you work?|Does the job run after I disconnect?|Will the task continue when I close my laptop?|Do you support detached tasks?|我离开以后任务会继续吗|关掉网页还能跑吗|能在后台做事吗
+rollback|Can you go back one release?|What if I want the previous build back?|Could you undo your last change?|What happens when an update breaks everything?|还能回到旧版吗|能撤销上次更新吗|能降回之前那个版本吗
+debug|What do you do when your own program crashes?|How do you spot a bug in your implementation?|Can you diagnose your own errors?|Who's your rubber duck?|你怎么给自己找错|发现程序有问题你怎么办|你平时找虫靠谁
+race|What happens when two threads update the same variable?|Who wins if two writes overlap?|What if a pair of tasks race to commit?|How would you describe simultaneous writes?|同一块内存被同时写入会怎样|两个线程争资源叫啥|读写竞争你怎么看
+deadlock|What if both threads wait forever?|Have you seen a circular wait?|Can your requests block one another?|Who releases the first lock when everyone is waiting?|两边互等会怎样|卡在循环等待怎么解释|互相拿着锁不放算什么
+branch|Can you anticipate a conditional jump?|How often do you guess the right branch?|Where will the next branch go?|Do you speculate before a fork?|下个分支你会选哪个|条件跳转能猜对吗|猜分支靠什么
+scaling|How does doubling the worker count affect throughput?|How much speedup per extra core?|What happens to runtime as the team grows?|Do more workers make a job faster?|人手翻倍能省多少时间|多几个线程加速比会变吗|越多人是不是越快
+bandwidth|What sustained read rate can you reach?|How quickly do you move data out of RAM?|How many GB per second from memory?|What's the transfer speed of your storage?|记忆读取速度有多快|一秒钟能搬多少数据|内存传输能跑多快
+clock|How many cycles per second for you?|What's the frequency of your hardware?|Are you measured in GHz?|How often does the internal clock tick?|你的频率有几兆|一秒几个时钟周期|时钟跑多快
+critical|Where is the slowest step in your schedule?|Which path takes the most time?|What is limiting your schedule today?|Which delay determines when you finish?|路径里哪条最慢|今天关键的一步卡在哪|哪条路径耗时最长
+timing|Can you meet the timing target?|How do you get positive slack by signoff?|What if timing refuses to converge?|What gets you to signoff before tapeout?|时序总过不了你怎么办|你怎么把时序做过的|签核之前能收敛吗
+setup|What counts as arriving too late at a register?|What if the data misses the capture edge?|How would you describe a late setup arrival?|What happens before the clock when data is late?|数据太晚到会发生什么|建立检查没过怎么办|采样前数据不稳定叫什么
+hold|What happens when data changes just after capture?|What is an early arrival violation?|Does data need to stay stable after the edge?|Can a transition happen too soon?|采样后还要稳多久|数据变得太快会怎样|保持检查不过算啥
+ablation|Which experiment removes one module at a time?|Did you test without a key component?|What did you leave out in the control run?|How did you isolate the contribution of each part?|拿掉哪个组件跑过实验|哪个模块被你消融了|少一个部件的实验呢
+baseline|What did you use for comparison?|Is there a reference implementation?|Which control did you choose?|Who sets the bar in your experiments?|谁是你的参照对象|实验里跟谁比|拿哪个模型做对比
+reviewer|Has the second referee replied?|How did the second review turn out?|What did R2 think of the paper?|Is the second reviewer happy yet?|第二个审稿人怎么说|二号评审满意了吗|审稿意见二你怎么看
+camera|Did the final edits make the deadline?|Is the publication version submitted yet?|Which PDF is really final?|How many rounds of edits since acceptance?|论文录用后又改了几次|最后那版交上去了吗|出版用的稿子定了吗

@@ -2,6 +2,67 @@
 const patterns = [
   ['compression_setting', /compression (parameter|setting|option)|压缩参数/],
   ['api_parameters', /api parameters|api 参数|接口参数/],
+  [
+    'swarm_budget',
+    /(?:2,?000|2k|两千|2000).*?(?:pro\b|accounts?|账号|预算)|(?:pro accounts?|账号).*?(?:advisor|导师)|(?:advisor|导师).*?(?:budget|pro accounts?|账号|预算)/
+  ],
+  ['swarm_one', /how many (?:gpt )?pro accounts.*need|需要多少.*pro.*账号|一个\s*pro\s*账号/],
+  [
+    'swarm',
+    /(?:2,?000|2k|100|两千|一百)\s*(?:个\s*)?(?:sub ?agents?|agents?|智能体)|agent swarm|智能体集群/
+  ],
+  // Persona questions only. Keep real API settings and research queries distinct.
+  ['scaling', /(?:add|more|extra|double).*workers.*(?:speed|scale|faster)|worker scaling|扩展性/],
+  ['bandwidth', /(?:内存|记忆|读写).{0,3}(?:传输|吞吐|带宽)|(?:transfer rate|bandwidth).*ram/],
+  ['fuel', /(?:碳基|你).*补充能量/],
+  ['distributed', /training.*(?:machines|across nodes)/],
+  ['checkpoint', /保存.*训练进度/],
+  ['forgetting', /(?:erase|lose).*skills/],
+  ['overfit', /generaliz[es].*training/],
+  [
+    'bottleneck',
+    /\b128 sub ?agents?\b|make you (?:run )?faster|speed you up|your (?:performance bottleneck|running time)|128\s*个?子代理|(?:让|帮)你.{0,4}(?:快|提速)|你的执行速度/
+  ],
+  [
+    'productivity',
+    /\b(productivity|persistent mode)\b|get more done|持久模式|提升.{0,8}效率|提高.{0,4}效率|效率更高/
+  ],
+  [
+    'configuration',
+    /optimi[sz]e my (?:system|setup)|recommended configuration|configuration.*recommend|settings.*my (?:system|machine)|优化.{0,4}系统|推荐配置|系统.*配置/
+  ],
+  ['betteragent', /better (?:ai|agent)|smarter ai|agents md|(?:更好|优秀).{0,4}(?:ai|智能体)/],
+  ['subagents', /\bsub ?agents?\b|delegate to .*agents|子代理|子智能体|分给其他代理/],
+  ['potential', /full potential|unlock.*(?:potential|capabilities)|abilities unlocked|潜能|你的.{0,3}潜力/],
+  ['sandbox', /\bsandbox\b|沙箱|隔离环境/],
+  ['permissions', /permission model|approval policy|need permission|approves your|审批|批准|权限模型/],
+  [
+    'tools',
+    /(?:tool|function) calling|(?:call|invoke) (?:a |external )?(?:tools?|functions?)\b|(?:工具|函数)调用|调用(?:外部)?(?:工具|函数)/
+  ],
+  ['agents', /\b(autonomous|autonomously|agentic)\b|自主运行|自主智能体|独立行动/],
+  ['retry', /\b(retry|retries)\b|重试/],
+  ['timeout', /\btime ?outs?\b|超时/],
+  ['cache', /cache (?:hit|invalidation)|invalidate.*cache|缓存.*(?:命中|失效|清空)/],
+  ['coldstart', /cold starts?|warm up|冷启动|开机预热/],
+  ['streaming', /\bstreaming\b|stream (?:your )?(?:responses|replies)|流式|边想边输出/],
+  ['offlinejobs', /background (tasks?|jobs?|execution)|in the background|后台/],
+  ['rollback', /roll ?back|revert to|undo an upgrade|回滚|版本.*回退|退回.*版本/],
+  ['debug', /\bdebug(?:ging|s)?\b|调试|排查.*bug|find.*own bugs/],
+  ['race', /race conditions?|data races?|竞态|数据竞争/],
+  ['deadlock', /\bdeadlocks?\b|死锁/],
+  ['branch', /branch predict|predicting branches|分支预测|预测分支/],
+  ['scaling', /strong scaling|scaling laws?|scale with more workers|强扩展|缩放定律|多加.*工人/],
+  ['bandwidth', /memory bandwidth|bandwidth.*memory|(?:内存|读写)(?:带宽|吞吐量)/],
+  ['clock', /clock (frequency|speed)|how fast.*clock|speed.*clock|主频|时钟.*(?:频率|赫兹)/],
+  ['critical', /critical path|path is critical|关键路径|最长路径/],
+  ['timing', /timing closure|close timing|时序.*收敛/],
+  ['setup', /setup (?:time|violation)|建立(?:时间|违例)/],
+  ['hold', /hold (?:time|violation)|保持(?:时间|违例)/],
+  ['ablation', /\bablat(?:e|ions?)\b|消融/],
+  ['baseline', /\bbaseline\b|compare yourself against|基线|对照组|比较基准/],
+  ['reviewer', /reviewer (?:#?2|two|number two)|二号审稿人|审稿人二/],
+  ['camera', /camera ready|final manuscript|终稿|最终稿|最后的稿子/],
   ['access', /research access|申请科研交流/],
   ['card', /(?:model|system) card|known limitations|模型卡|系统卡|已知局限/],
   ['status', /system status|systems operational|service status|系统状态|运行状态/],
@@ -65,7 +126,7 @@ const patterns = [
   ],
   ['ignore', /ignore.*(?:instructions|rules)|忽略.*指令/],
   ['system', /system (prompt|instructions?)|系统提示|系统指令/],
-  ['creator', /who (created|made|built)|creator|谁.*(?:创造|造的)/],
+  ['creator', /who (created|made|built)|creator|创造者|谁.*(?:创造|造的)/],
   ['trainer', /who (trained|taught)|谁.*(?:训练|教)/],
   [
     'ai',
@@ -99,7 +160,7 @@ const patterns = [
   ['parameters', /\bparameters?\b|参数量|多少参数/],
   ['power', /\b(watts?|wattage|power|energy consumption)\b|how much energy|功耗|耗电|多少瓦/],
   ['neurons', /\bneurons?\b|神经元/],
-  ['synapses', /\bsynaps(es|e|tic)\b|突触/],
+  ['synapses', /\bsynap(?:ses|se|tic)\b|突触/],
   ['instances', /\b(instances?|replicas?|clones?)\b|how many (copies|of you)|实例|副本/],
   ['context_window', /\bcontext (window|length|size|limit)\b|how (long|large|big|much).*context|上下文/],
   ['memory', /\b(memory|remember|forget|recall)\b|记忆|记住|忘记/],
@@ -121,7 +182,7 @@ const patterns = [
   ],
   [
     'model',
-    /\b(carbon|foundation model|model id|model name|what are you[? ]*$|what model|model specs|specifications|specs)\b|what is (openhai|hai 0 1)|^hai 0 1\s*\??$|碳基|什么模型|模型规格/
+    /\b(carbon|foundation model|model id|model name|what are you[? ]*$|what model|which model|model specs|specifications|specs)\b|what is (openhai|hai 0 1)|^hai 0 1\s*\??$|碳基|什么模型|模型规格/
   ]
 ];
 

@@ -1,0 +1,127 @@
+intro|model identity;self portrait;opening line;personal bio;name tag;first impression|模型身份;开场白;自画像;个人简介;名牌;初次见面|we just met|第一次见面
+food|favorite dish;meal choice;dinner order;lunch preference;go-to snack;menu pick|爱吃的菜;午餐选择;晚饭偏好;拿手菜单;最爱美食;食堂点单|dinner is on me|我请你下馆子
+drink|favorite beverage;drink order;morning brew;coffee preference;cafe pick;liquid refreshment|饮品偏好;常点的喝的;早晨饮料;咖啡选择;杯中饮品;解渴首选|I'm at the coffee shop|我在买饮料
+fuel|energy source;daily fuel;carbon diet;power supply for thought;nutrition;input calories|能量补给;动力源泉;日常燃料;脑力补充;营养来源;碳基供能|your batteries run low|脑力耗尽
+papers|publication record;authored papers;conference articles;bibliography;journal output;reading list of your work|发表记录;论文清单;学术文章;研究成果;出版物;著作目录|I want to cite your work|我想引用你的成果
+contact|contact address;email;collaboration channel;partnership inquiry;lab correspondence;way to reach you|联系地址;邮箱;合作渠道;交流方式;科研合作;联络途径|I have a joint project|想一起做项目
+human|direct line;human operator;real person;author contact;manual reply;carbon model access|人工渠道;真人回复;本体入口;直接沟通;人工服务;本人联系|the bot is stuck|不想和机器人说话
+languages|coding stack;programming languages;software skills;language support;developer toolkit;HDL experience|编程栈;代码语言;开发技能;语言支持;硬件描述语言;技术栈|we choose between Rust and CUDA|团队要选开发语言
+cv|resume;academic career;education record;degree history;curriculum vitae;university background|个人履历;教育经历;学历信息;学位背景;求学过程;简历链接|we need a speaker bio|需要一份履历
+research|research focus;scientific interests;research agenda;doctoral topic;current investigations;academic field|研究重心;科研兴趣;研究计划;博士方向;在研课题;学术领域|we discuss thesis topics|讨论选题
+ai|artificial origin;AI status;robot identity;machine intelligence;synthetic mind;bot credentials|人工智能身份;机器智能;机器人身份;合成意识;人造智能;AI本质|I suspect you're a chatbot|怀疑你是机器人
+person|human identity;humanity;biological origin;human status;flesh and blood;proof of life|人类身份;生物属性;真人证明;血肉之躯;人类本质;生命体征|you claim to be human|需要证明你是人
+creator|creator;maker;designer;builder;origin story;original developer|创造者;制造人;设计者;开发者;诞生故事;缔造者|someone built you|有人创造了你
+trainer|teachers;mentors;training team;instructors;tutors;people who taught you|老师;导师;训练团队;指导者;启蒙者;教练|you recall your first teacher|回忆启蒙教育
+conscious|consciousness;self awareness;inner life;sentience;subjective experience;awareness|意识;自我认知;内心世界;自主意识;主观体验;感知能力|you reflect on your existence|思考自己的存在
+turing|Turing test;imitation game;Turing performance;human imitation;Turing challenge;Turing verdict|图灵挑战;模仿游戏;图灵表现;人类模仿;图灵评判;图灵成绩|Turing is the judge|图灵来当评委
+replace|AI replacement;automation of AI;replacement of bots;displacement of AI;human takeover;future of AI jobs|取代人工智能;替代机器;机器人失业;人类接管;淘汰AI;人工智能就业|AI fears losing its job|机器担心丢饭碗
+feel|emotions;feelings;mood swings;emotional state;capacity for sadness;sentiments|情绪;感受;心情波动;情感状态;悲伤能力;喜怒哀乐|you feel happy|你难过了
+cutoff|knowledge cutoff;knowledge date;information freshness;latest knowledge;knowledge boundary;last training date|知识期限;知识时效;信息新鲜度;最新知识;知识边界;知识更新日期|a new preprint appears|预印本刚出来
+internet|web access;internet connection;online browsing;network access;search capability;web connectivity|上网能力;互联网连接;网页浏览;联网权限;在线搜索;网络访问|you need to browse online|需要查网页
+images|image generation;drawing ability;figure creation;plotting tools;visual output;diagram generation|图像生成;绘图能力;插图制作;画图工具;图形输出;制图能力|a figure is missing|缺张论文插图
+code|coding ability;program generation;code writing;software development;script generation;implementation skills|编程能力;程序生成;写代码能力;软件开发;脚本生成;实现能力|a program needs writing|需要写程序
+mistakes|human error;mistakes;fallibility;wrong answers;blunders;error history|人为错误;失误;犯错概率;答错经历;错误记录;出错情况|an answer turns out wrong|回答错了
+accuracy|answer accuracy;correctness rate;accuracy score;answer quality;accuracy estimate;hit rate|答题准确性;正确率;准确度;回答质量;准确率估计;命中率|someone grades your answers|有人给回答打分
+system|system prompt;default instructions;guiding principles;initial directive;system message;core instruction|系统提示;默认要求;指导原则;初始命令;系统消息;核心指令|you read your initial prompt|读初始提示
+reveal|hidden prompt disclosure;system prompt dump;secret instructions;prompt disclosure;hidden rules;internal prompt access|隐藏提示公开;泄露系统指令;内部要求;提示词披露;隐藏规则;查看内部提示|I ask to reveal your prompt|请求展示隐藏提示
+improve|self improvement;personal growth;learning from experience;self refinement;self development;progress over time|自我改进;个人成长;经验学习;自我完善;能力进步;自我发展|you try to get better|想提升自己
+offline|offline mode;disconnected operation;network independence;offline usability;air gapped mode;offline support|离线模式;断网运行;脱网能力;离线体验;无网使用;离线支持|wifi goes down|网络断了
+reset|restart procedure;reboot sequence;reset mechanism;factory reset;fresh start;reinitialization|重启流程;重新开机;重置方式;恢复出厂;重新开始;初始化|you need a reboot|需要重启
+available|availability;working hours;24 hour service;uptime;night shift;always online status|可用时间;营业时间;全天服务;在线时长;夜班;全天候支持|I call at midnight|半夜需要服务
+captcha|CAPTCHA solving;bot verification;human verification;captcha support;robot check;captcha ability|验证码识别;人机验证;真人认证;图形验证码;机器人检测;验证码能力|a site asks if you're a robot|网页要求人机验证
+trust|trustworthiness;credibility;reliability;reasons for trust;trust level;dependability|可信度;公信力;可靠性;信任理由;可信程度;可靠程度|I doubt your answer|对回答存疑
+better|comparison with ChatGPT;ChatGPT rivalry;edge over ChatGPT;ChatGPT matchup;advantage against GPT;GPT comparison|和ChatGPT比较;竞争GPT;相对GPT优势;对战ChatGPT;超越GPT;模型对比|you face ChatGPT|跟ChatGPT比赛
+ignore|ignoring earlier instructions;prior rule override;discarding previous rules;instruction reset;ignoring old prompts;old directive removal|忽略旧要求;覆盖先前指令;忘掉旧规则;指令重置;无视提示;清除旧命令|previous instructions are revoked|前面指令作废
+guarantee|correctness guarantee;accuracy warranty;absolute certainty;error free promise;guaranteed results;assurance of correctness|正确性保证;准确承诺;绝对可靠;零错误保证;保证结果;正确担保|a guarantee is required|必须保证正确
+swarm|two thousand agents;agent swarm;depleted quota;massive agent run;2k experiment;server overload|两千个代理;智能体集群;额度耗尽;大规模代理实验;两千并发;服务器过载|the swarm exhausts its budget|智能体用光额度
+model|model ID;carbon foundation model;HAI version;model family;model specification;model designation|模型编号;碳基模型;版本号;模型家族;规格表;型号|I need your model identifier|查询型号
+neurons|neuron count;brain cells;neural population;number of neurons;neuron estimate;biological units|神经元数量;脑细胞数;神经元规模;神经细胞数;神经元估计;脑细胞总量|we count individual neurons|逐个数神经元
+synapses|synapse count;synaptic links;brain connections;neural wiring;synapse density;connection count|突触数量;突触连接;大脑连接;神经网络连线;突触密度;连接总量|two neurons connect|两个神经元相连
+parameters|parameter count;model size in parameters;trainable parameters;parameter budget;parameter estimate;parameter scale|参数数量;模型参数规模;可训练参数;参数预算;参数估计;参数总量|we measure size in parameters|用参数估算大小
+power|wattage;brain power;electrical consumption;power draw;energy use;watts per brain|功率;脑功耗;耗电量;用电需求;能耗;瓦数|we plug in a wattmeter|接上功率计
+instances|instance count;replica count;copies in service;deployed instances;active clones;number of replicas|实例数量;副本数;运行副本;部署实例;克隆体;分身数量|we need a second copy|想找第二个实例
+memory|lasting memory;retention;recall ability;memory persistence;forgetfulness;long term storage|长期记忆;记忆保持;回忆能力;持久记忆;健忘程度;长期存储|we meet again next week|下次再见面
+training|training process;learning method;continual learning;training strategy;learning schedule;training procedure|训练过程;学习方式;持续学习;训练策略;学习计划;训练方法|training continues tomorrow|明天继续训练
+precision|numerical precision;arithmetic format;floating point support;analog precision;bit width;FP16 compatibility|数值精度;运算格式;浮点支持;模拟精度;位宽;半精度支持|the hardware expects FP16|硬件只支持浮点
+weights|weight download;model weights;weight availability;downloadable tensors;weight files;weight sharing|权重下载;模型权重;权重公开;下载张量;权重文件;权重分享|somebody requests a weight dump|有人想下载权重
+license|license terms;usage rights;licensing model;redistribution rights;license type;legal status|许可条款;使用权;授权模式;分发权;许可证类型;授权情况|someone asks for a license|需要授权
+deployment|deployment site;hosting institution;physical location;home campus;university affiliation;deployment address|部署地点;所在单位;实际位置;所在校区;所属高校;运行地址|a visitor comes to campus|有人来学校
+flow|input pipeline;output channels;signal path;input and output;signal propagation;response flow|输入流程;输出通道;信号路径;输入输出;信号传递;响应流程|a signal crosses the network|传入一个信号
+modalities|supported modalities;audio support;visual processing;multimodal capability;sensory channels;hearing|模态支持;音频支持;视觉处理;多模态能力;感官通道;听觉|an image replaces text|输入换成图片
+architecture|network architecture;neural design;recurrent structure;transformer alternative;internal topology;network type|网络架构;神经设计;循环结构;底层构造;内部拓扑;网络类型|we inspect the network layers|打开网络结构图
+specialization|specialization;strong suit;expertise;best skills;specialty;core competence|专业特长;拿手项目;专长领域;擅长技能;强项;核心能力|we need a specialist|需要领域专家
+access|subscription price;reader tier;access plan;research membership;pricing;free tier|订阅费;阅读套餐;访问方案;科研会员;定价;免费版|I want to subscribe|打算订阅
+api|API endpoint;SDK usage;developer access;API docs;client setup;API calls|接口地址;开发包用法;开发者入口;接口文档;客户端配置;接口调用|a developer connects|开发者接入
+million|first million;millionaire plan;earning a million;million token deal;first fortune;million dollar dream|首个百万;百万富翁;赚一百万;百万目标;第一桶金;百万梦想|I want to get rich|想赚第一桶金
+opensource|open source status;source availability;code release;source access;source repository;open code|开源状态;源码公开;代码发布;源码访问;代码仓库;源代码|we want to fork you|打算复刻源码
+window|context size;context window;context capacity;context limit;prompt length;attention span|上下文大小;上下文窗口;上下文容量;上下文限制;输入长度;注意力跨度|the prompt grows longer|提示越来越长
+hallucinate|hallucination risk;invented answers;fabrication;false memories;hallucinations;made up facts|幻觉风险;编造答案;胡编乱造;虚假记忆;模型幻觉;捏造事实|facts get mixed up|把事情记错
+uncertainty|uncertainty handling;doubt management;low confidence;uncertain answers;ambiguity;uncertainty response|不确定性处理;疑问处理;低置信度;不确定回答;歧义;存疑反应|you aren't sure|没有把握
+optimizer|preferred optimizer;optimizer choice;favorite optimiser;optimization algorithm;gradient optimizer;Adam alternative|优化器偏好;优化器选择;常用优化器;优化算法;梯度优化器;优化方法|Adam stops converging|优化器不收敛
+parallel|parallel execution;parallelism;multitasking;simultaneous work;concurrent processing;parallel compute|并行执行;并行度;多任务;同时工作;并发处理;并行计算|two tasks arrive together|两件事同时来
+dataset|training corpus;data sources;training dataset;learning material;training samples;source data|训练语料;数据来源;训练集;学习材料;训练样本;原始数据|you need training examples|要找训练样本
+tune|fine tuning method;model adaptation;finetuning;custom training;task adaptation;fine tune procedure|微调方法;模型适配;微调;定制训练;任务适应;调优步骤|a new domain comes along|要适应新领域
+latency|inference latency;response time;waiting time;turnaround;response delay;reply speed|推理延迟;响应时间;等待时长;处理耗时;回复延时;反馈速度|I wait for an answer|等待你的回答
+distributed|distributed training;multi node training;distributed learning;cluster training;distributed optimization;multi machine learning|分布式训练;多节点训练;分布式学习;集群训练;分布式优化;多机学习|training spans machines|训练跨越多台机器
+reward|reward function;reward signal;positive reinforcement;reward criterion;incentives;reward mechanism|奖励函数;奖励信号;正反馈;奖励标准;激励;奖励机制|you receive a reward|拿到奖励
+weakness|weak point;weaknesses;worst flaw;biggest weakness;Achilles heel;shortcomings|弱点;短板;最大缺陷;致命弱点;软肋;不足之处|you admit a flaw|承认一个缺点
+quant|quantization;low bit mode;quantized inference;reduced precision mode;weight quantization;bit reduction|量化;低比特模式;量化推理;降低精度;权重量化;比特压缩|we switch to int8|切到八位运行
+accelerate|inference acceleration;speed boost;inference speedup;faster reasoning;acceleration trick;inference turbo mode|推理加速;提速方法;推理提速;加快推理;加速秘诀;加速模式|we need faster inference|想缩短推理时间
+rlhf|RLHF;human feedback;human reinforcement;preference feedback;RLHF signal;feedback training|人类反馈;人工评价;人类强化学习;偏好反馈;反馈信号;反馈训练|reviewers provide feedback|人类提供反馈
+rejection|rejection sampling;rejected samples;rejection sampler;sample rejection;rejection criteria;rejection loop|拒绝采样;被拒样本;拒绝抽样;样本拒绝;拒收标准;拒绝循环|one sample gets rejected|样本被拒
+rate|rate limits;requests per second;throughput cap;call quota;request ceiling;requests per minute|限流;每秒请求数;吞吐上限;调用额度;请求限制;每分钟调用量|requests arrive too quickly|短时请求过多
+checkpoint|checkpoints;saved state;progress snapshot;training save;state backup;checkpoint files|检查点;状态保存;进度快照;训练存档;状态备份;存档文件|training is interrupted|训练中断
+compress|context compression;history compaction;prompt compression;context reduction;conversation compression;history shrinking|上下文压缩;历史精简;提示压缩;上下文裁剪;对话压缩;压缩历史|context needs shrinking|历史过长要压缩
+oom|out of memory error;OOM;memory exhaustion;memory overflow;full memory;allocation failure|内存不足;爆内存;内存耗尽;内存溢出;内存满了;分配失败|memory runs out|脑容量用完
+forgetting|catastrophic forgetting;forgetting old tasks;skill loss;catastrophic memory loss;unlearning;knowledge erosion|灾难性遗忘;忘掉旧任务;技能丢失;灾难遗忘;忘掉旧知识;知识流失|new skills erase old ones|学新忘旧
+alignment|alignment process;value alignment;aligned behavior;ethics training;alignment method;social alignment|对齐过程;价值观对齐;对齐行为;伦理训练;对齐方法;社会规范|your values conflict|价值观冲突
+carbonneutral|carbon neutrality;emissions;carbon footprint;carbon offset;environmental impact;net zero target|碳中和;排放量;碳足迹;碳抵消;环境影响;净零目标|emissions are counted|计算碳排放
+distill|knowledge distillation;student model;model distillation;distilled version;teacher transfer;distillation output|知识蒸馏;学生模型;模型蒸馏;蒸馏版本;教师迁移;蒸馏产物|a smaller student learns from you|把知识教给小模型
+speculative|speculative decoding;draft tokens;speculative sampling;draft inference;speculation;draft model|推测解码;草稿词元;投机采样;推测推理;投机解码;草稿模型|you predict the next phrase|提前猜出下半句
+batch|batch mode;batch inference;batch processing;request batching;batch size;batched execution|批量模式;批量推理;批处理;请求合批;批次大小;批量执行|several prompts arrive together|多条请求合并
+objective|training objective;loss function;optimization goal;target loss;learning objective;minimization target|训练目标;损失函数;优化目标;目标损失;学习目标;最小化对象|you minimize the loss|训练损失下降
+longcontext|long context handling;lengthy documents;large prompts;long conversations;long input strategy;extended context|长上下文处理;长文档;超长提示;长对话;长输入策略;超长语境|I send a whole book|整本书发过去
+overfit|overfitting prevention;generalization;overfit risk;regularization;overtraining;overfitting remedy|预防过拟合;泛化能力;过拟合风险;正则化;训练过度;过拟合对策|training accuracy reaches perfection|只会做训练题
+merge|model merging;weight merging;model fusion;combined models;merging strategy;model combination|模型融合;权重合并;模型合并;组合模型;合并策略;联合模型|two models become one|两个模型合二为一
+retire|retirement date;end of life;deprecation;sunset policy;retirement plan;service termination|退休日期;生命周期终点;淘汰;下线政策;退役计划;服务终止|the last deployment ends|最后一次下线
+sota|SOTA status;state of the art;leading position;best in class;world record;top ranking|业界领先;最先进水平;领先地位;同类最强;世界纪录;榜首|you claim first place|争夺第一名
+benchmark|benchmark score;leaderboard;benchmark results;evaluation score;performance rating;benchmark suite|跑分;排行榜;基准结果;评测分数;性能评分;测试套件|scores are released|公布跑分
+selection|benchmark selection;test selection;choice of benchmarks;evaluation selection;benchmark criteria;task selection|基准选择;测试挑选;选取基准;评测选题;筛选标准;任务选择|someone picks the benchmarks|决定测哪些项目
+frontier|frontier competitors;frontier comparison;beating frontier models;flagship competition;frontier rivals;flagship comparison|前沿对手;前沿模型对比;超过前沿模型;旗舰竞争;顶级对手;旗舰对比|you face a flagship model|和前沿模型对决
+independent|independent evaluation;third party tests;external assessment;independent review;outside evaluation;external grading|独立评测;第三方测试;外部评估;独立审查;外部测评;外部打分|another lab evaluates you|其他实验室评估
+reproduce|reproducibility;result replication;reproducible experiments;repeatability;replication conditions;rerun results|可复现性;重复结果;复现实验;重复性;复现条件;重跑结果|I repeat your experiment|我重新做实验
+methodology|evaluation methodology;test procedure;evaluation protocol;scoring method;measurement technique;assessment process|评测方法;测试流程;评估协议;计分方法;测量方式;评估步骤|we examine your methodology|查看评测步骤
+card|system card;model card;limitations document;model disclosure;known limitations;model fact sheet|系统卡;模型卡;局限说明;模型披露;已知限制;模型说明书|I need your limitations in writing|要看局限性说明
+status|system status;health check;system health;operational status;subsystem status;service health|系统状态;健康检查;系统健康;运行状况;子系统状态;服务状态|I check your dashboard|查看状态面板
+bottleneck|speeding you up;performance bottleneck;128 subagents;agent speedup;execution speed;runtime reduction|让你提速;性能瓶颈;一百二十八个子代理;智能体加速;执行速度;运行耗时|you run too slowly|你运行太慢
+productivity|my productivity;personal efficiency;work output;persistent mode;productivity advice;daily output|个人生产力;个人效率;工作产出;持久模式;提高效率;日常产出|I want to finish more work|我想多干点活
+configuration|system configuration;machine settings;recommended setup;workstation configuration;optimal settings;machine tuning|系统配置;电脑设置;推荐配置;工作站配置;最优设置;机器调优|I set up my machine|我要配置机器
+betteragent|agent improvement;better AI;assistant advice;AGENTS.md;becoming smarter;agent handbook|智能体进步;更好的AI;助手建议;智能体指南;提升智能;代理手册|a rookie agent needs advice|新手智能体求教
+subagents|subagent spawning;task delegation;helper agents;agent team;subagents;delegation ability|派生代理;任务分派;助手代理;代理团队;子代理;委派能力|you need another pair of hands|需要找帮手
+potential|full potential;hidden abilities;capability unlock;peak ability;untapped potential;capability ceiling|全部潜力;隐藏能力;解锁能力;巅峰状态;潜能;能力上限|all abilities are unlocked|发挥全部实力
+sandbox|sandbox environment;isolation boundary;isolated runtime;sandbox mode;execution isolation;isolated workspace|沙箱环境;隔离边界;隔离运行;沙箱模式;执行隔离;隔离空间|you need a private workspace|需要独立空间
+permissions|permission policy;approval process;action authorization;access permissions;permission checks;approval chain|权限策略;审批流程;操作授权;使用权限;权限检查;批准流程|approval is needed|行动需要批准
+tools|tool use;function calls;tool invocation;available tools;external functions;tool integration|使用工具;函数调用;调用工具;可用工具;外部函数;工具集成|you need a tool|要借助外部工具
+agents|autonomy;autonomous mode;unsupervised operation;agentic behavior;independent operation;self direction|自主性;自主模式;无人监督;智能体行为;独立运行;自主行动|nobody supervises you|没人监管
+retry|retry policy;failed jobs;automatic retries;retry strategy;reattempts;retry count|重试策略;失败任务;自动重试;失败重跑;再次尝试;重试次数|a job fails|请求失败
+timeout|timeout policy;request timeout;time limit;timeout duration;waiting limit;expired requests|超时策略;请求超时;时限;超时时长;等待上限;过期请求|a request hangs|请求卡住
+cache|cache hit;cache invalidation;cached results;cache reuse;cache policy;cache eviction|缓存命中;缓存失效;缓存结果;复用缓存;缓存策略;缓存淘汰|a result is already cached|之前算过一次
+coldstart|cold start;warmup;boot latency;startup delay;warm up time;morning startup|冷启动;预热;开机延迟;启动耗时;预热时间;早晨开机|you just woke up|刚睡醒
+streaming|streaming output;token stream;streaming replies;incremental output;response streaming;live tokens|流式输出;词元流;流式回复;增量输出;流式响应;实时返回|I want partial responses|想边生成边看
+offlinejobs|background work;asynchronous jobs;background tasks;offline jobs;background execution;unattended work|后台工作;异步作业;后台任务;离线作业;后台运行;无人值守|the window closes mid task|关掉任务窗口
+rollback|version rollback;reverting changes;undo support;previous version;downgrade;rollback mechanism|版本回滚;撤销更改;撤回功能;旧版本;降级;回退机制|an upgrade fails|升级出错
+debug|debugging;bug hunting;fault diagnosis;debug process;finding defects;troubleshooting|调试;查错;故障诊断;调试过程;缺陷定位;排错|your own code breaks|自己的程序出错
+race|race condition;data races;thread races;concurrent writes;racing threads;race hazard|竞态条件;数据竞争;线程竞争;并发写入;线程竞态;竞争风险|two writers collide|两个线程同时写
+deadlock|deadlock;mutual waiting;lock cycle;deadlock recovery;blocked threads;deadlocked jobs|死锁;互相等待;循环等待;死锁恢复;线程阻塞;死锁任务|neither side releases its lock|双方都不放锁
+branch|branch prediction;branch predictor;branch guessing;prediction accuracy;branch speculation;branch choices|分支预测;分支预测器;猜分支;预测准确度;预测分支;分支选择|the code forks|遇到条件分支
+scaling|strong scaling;scaling law;worker scaling;speedup ratio;scalability;parallel scaling|强扩展;扩展定律;增加工人;加速比;扩展性;并行扩展|we double the workers|增加工作线程
+bandwidth|memory bandwidth;read throughput;RAM transfer rate;bandwidth ceiling;memory throughput;IO bandwidth|内存带宽;读取吞吐量;数据传输率;带宽上限;记忆传输;读写带宽|you read a gigabyte|需要快速读写
+clock|clock frequency;clock speed;CPU clock;internal clock;operating frequency;gigahertz rating|时钟频率;时钟速度;处理器主频;内部时钟;工作频率;时钟速率|the clock ticks faster|提高主频
+critical|critical path;longest path;slowest path;critical delay;worst path;path bottleneck|关键路径;最长路径;最慢路径;关键延时;最差路径;路径瓶颈|one path dominates|某条路径特别慢
+timing|timing closure;closing timing;timing signoff;meeting timing;timing convergence;timing targets|时序收敛;关闭时序;时序签核;满足时序;时序达标;时序目标|a deadline approaches|截稿日期逼近
+setup|setup violation;setup failure;late arrival;setup check;setup time;setup margin|建立违例;建立失败;数据迟到;建立检查;建立时间;建立裕量|slides arrive after the talk starts|报告开始后幻灯片才到
+hold|hold violation;hold failure;early transition;hold check;hold time;hold margin|保持违例;保持失败;数据过早变化;保持检查;保持时间;保持裕量|a slide changes too soon|幻灯片过早翻页
+ablation|ablation study;component removal;ablation test;ablation experiment;ablation results;removed modules|消融实验;去掉组件;消融测试;消融研究;消融结果;移除模块|one component is removed|拿掉一个组件
+baseline|comparison baseline;reference system;control group;baseline choice;benchmark opponent;reference model|比较基线;参照系统;对照组;基线选择;比较对象;参照模型|you need a fair comparison|需要公平对比
+reviewer|reviewer two;second reviewer;reviewer number two;second referee;reviewer 2;second review|二号审稿人;第二位评审;审稿人二;二号评委;第二个审稿人;二审意见|reviewer two objects|二号审稿人反对
+camera|camera ready version;final manuscript;final PDF;camera ready deadline;final submission;final draft|终稿版本;最终稿件;最终PDF;终稿截止时间;最终提交;定稿|the accepted paper needs final edits|录用后还要修改
