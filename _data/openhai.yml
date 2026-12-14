@@ -22,7 +22,7 @@ model:
   modalities: Text, Vision, Audio, Physical Interaction
   specialization: EDA, HPC, Static Timing Analysis
   weights: Not downloadable
-  license: Human Rights
+  license: Carbon-1.0
   inputs: [Text, Vision, Audio]
   outputs: [Code, Research, Action]
   access:

@@ -178,7 +178,7 @@ async function answer({ prompt, context, params, previous }, origin, pick) {
 
   if (subject === 'deployment') {
     const profile = await readSite(origin, profilePath);
-    return { render: () => `${profile.school}, ${profile.employer}.`, path: '/openhai/#model' };
+    return { render: () => chinese ? `部署于${profile.affiliation_zh}。` : `${profile.school}, ${profile.employer}.`, path: '/openhai/#model' };
   }
   if (modelTopics.has(subject)) {
     const { data } = await readSite(origin, modelsPath);
@@ -231,10 +231,11 @@ async function answer({ prompt, context, params, previous }, origin, pick) {
       path: profilePath
     };
   const affiliation = `${p.school}, ${p.employer}`;
+  const cvZh = `${p.name_zh}，${p.affiliation_zh}${p.degree_zh}。`;
   if (subject === 'profile')
     return {
       render: () =>
-        chinese ? `${p.name_zh} · ${p.bio}。研究方向：${p.research}` : `${p.name} · ${p.bio}. ${p.research}`,
+        chinese ? cvZh + p.research_zh : `${p.name} · ${p.bio}. ${p.research}`,
       path: '/'
     };
   if (subject === 'contact') {
@@ -251,11 +252,13 @@ async function answer({ prompt, context, params, previous }, origin, pick) {
   if (subject === 'languages') return { render: () => p.programming, path: '/cv/' };
   if (subject === 'cv') {
     return {
-      render: () => `${p.name} · ${p.degree}, ${affiliation}.${detailed ? ' Skills: ' + p.programming : ''}`,
+      render: () => chinese
+        ? cvZh + (detailed ? `编程语言：${p.programming}。` : '')
+        : `${p.name} · ${p.degree}, ${affiliation}.${detailed ? ' Skills: ' + p.programming : ''}`,
       path: '/cv/'
     };
   }
-  if (subject === 'research') return { render: () => p.research, path: '/cv/' };
+  if (subject === 'research') return { render: () => chinese ? p.research_zh : p.research, path: '/cv/' };
 
   function render() {
     const identity = pick(

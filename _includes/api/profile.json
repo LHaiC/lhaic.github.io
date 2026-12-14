@@ -14,6 +14,9 @@
   "fuel": {{ fuel | strip | jsonify }},
   "school": {{ site.author.school_short | jsonify }},
   "degree": {{ include.cv.degree | jsonify }},
+  "degree_zh": {{ include.cv.degree_zh | jsonify }},
+  "affiliation_zh": {{ include.cv.affiliation_zh | jsonify }},
+  "research_zh": {{ include.cv.research_zh | jsonify }},
   "research": {{ include.cv.research | jsonify }},
   "programming": {{ include.cv.programming | jsonify }},
   {% endif %}

@@ -1,7 +1,10 @@
 ---
 layout: cv-layout
 title: "CV"
-degree: "Ph.D. in Integrated Circuit Science and Engineering"
+degree: "Ph.D. student in Integrated Circuit Science and Engineering"
+degree_zh: "集成电路科学与工程专业在读博士生"
+affiliation_zh: "北京大学集成电路学院"
+research_zh: "我的研究方向是高性能电子设计自动化（EDA），重点关注 GPU 加速、静态时序分析、延迟建模和时序驱动优化。"
 research: "High-performance EDA systems, GPU acceleration, static timing analysis, delay modeling, and timing-driven optimization."
 programming: "C/C++, CUDA, Rust, Python, Verilog"
 permalink: /cv/

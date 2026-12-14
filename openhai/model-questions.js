@@ -167,7 +167,7 @@ const patterns = [
   ['training', /\b(training|trained|continual learning|learn|fine tune)\b|训练|学习/],
   ['precision', /\b(precision|fp16|fp32|bf16|quantized|electrochemical)\b|精度|量化/],
   ['weights', /\bweights?\b|download (you|the model)|权重|下载模型/],
-  ['license', /\blicen[sc](e|ing)\b|human rights|许可|授权/],
+  ['license', /\blicen[sc](e|ing)\b|carbon 1 0|许可|授权/],
   [
     'deployment',
     /\b(deployed|deployment|hosted|based at|located|campus|affiliation)\b|where (are you|is hai 0 1) based|which (school|university)|部署|学院|在哪所大学/
@@ -294,6 +294,8 @@ export function modelReply(subject, model, chinese) {
         `${model.weights}. My weights are available on a bathroom scale. My work is available online.`,
         path
       ];
+    case 'license':
+      return [`License: ${model.license} (Non-Transferable, All Biological Rights Reserved).`, path];
     case 'api':
       return [
         `Try ${model.id} in the Playground, or open SDK & Examples for Python, JavaScript and cURL.`,
